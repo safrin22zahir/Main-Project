@@ -1,0 +1,68 @@
+file_name,column_name,data_type,description
+stores_channels.csv,store_id,String (PK),Unique store or digital channel identifier (STR-001 to STR-010)
+stores_channels.csv,store_name,String,Official store or digital storefront name
+stores_channels.csv,channel_type,String,"Sales channel: Brick & Mortar, Outlet, E-Commerce, Mobile App"
+stores_channels.csv,store_tier,String,"Store grading (Flagship, Tier 1 Mall, High Street, Tier 2 Mall, Outlet, Digital)"
+stores_channels.csv,city,String,UK city location (Online for digital channels)
+stores_channels.csv,region,String,UK geographic region
+stores_channels.csv,sq_ft,Integer,Retail floor area in square feet (0 for Digital)
+stores_channels.csv,opened_date,Date (YYYY-MM-DD),Date store or platform launched
+products_skus.csv,sku_id,String (PK),Stock Keeping Unit encoding Style-Color-Size (e.g. STY-101-BLK-M)
+products_skus.csv,style_id,String,Parent garment style code (STY-101 to STY-504)
+products_skus.csv,product_name,String,Commercial garment style name
+products_skus.csv,category,String,"Merchandise division (Outerwear, Knitwear, Tops, Bottoms, Denim, Dresses, Footwear, Accessories)"
+products_skus.csv,subcategory,String,Product class within category
+products_skus.csv,gender_department,String,"Womenswear, Menswear, or Unisex"
+products_skus.csv,season_code,String,"Fashion drop season: Core (Evergreen), AW25 (Autumn/Winter), SS26 (Spring/Summer)"
+products_skus.csv,color_code,String,3-letter colorway code
+products_skus.csv,color_name,String,Commercial color description
+products_skus.csv,size,String,"Garment/footwear size (XS-XL, UK 5-UK 9, ONE SIZE)"
+products_skus.csv,fabric_composition,String,Primary textile/material spec
+products_skus.csv,supplier_id,String,Vendor/factory identifier
+products_skus.csv,unit_cost_gbp,Float,Landed unit cost (COGS) in GBP
+products_skus.csv,rrp_gbp,Float,Recommended Retail Price (full ticket price) in GBP
+products_skus.csv,launch_date,Date (YYYY-MM-DD),Initial drop date in stores/online
+customers.csv,customer_id,String (PK),Unique customer ID (CUST-00001 to CUST-01200)
+customers.csv,customer_name,String,Customer full name
+customers.csv,loyalty_tier,String,"CRM membership tier (Guest / Non-Member, Bronze, Silver, Gold VIP)"
+customers.csv,age_bracket,String,Customer demographic age group
+customers.csv,city,String,Customer residential city (~1% missing values for cleaning practice)
+customers.csv,acquisition_channel,String,First-touch marketing acquisition channel
+customers.csv,signup_date,Date (YYYY-MM-DD),Account creation date
+customers.csv,marketing_opt_in,String,GDPR email/SMS marketing consent (Yes/No)
+sales_transactions.csv,transaction_line_id,String (PK),Unique order line item ID
+sales_transactions.csv,order_id,String,Basket/Order ID (multiple lines share an order_id for multi-item baskets)
+sales_transactions.csv,order_date,Date (YYYY-MM-DD),Transaction date (Nov 2025 – Oct 2026)
+sales_transactions.csv,store_id,String (FK),Links to stores_channels.csv
+sales_transactions.csv,customer_id,String (FK),Links to customers.csv (Null for anonymous in-store POS walk-ins)
+sales_transactions.csv,sku_id,String (FK),Links to products_skus.csv
+sales_transactions.csv,quantity,Integer,Units purchased on line item
+sales_transactions.csv,unit_rrp_gbp,Float,Full ticket price per unit in GBP
+sales_transactions.csv,discount_pct,Float,Markdown/promo discount percentage applied
+sales_transactions.csv,promo_code,String,"Promotion or markdown bucket (FULL_PRICE, BFCM25, WINTER_SALE, OUTLET_30, etc.)"
+sales_transactions.csv,unit_selling_price_gbp,Float,Actual realized selling price per unit after discount
+sales_transactions.csv,gross_sales_gbp,Float,unit_rrp_gbp * quantity (pre-discount demand)
+sales_transactions.csv,discount_amount_gbp,Float,Total markdown value given away in GBP
+sales_transactions.csv,net_sales_gbp,Float,Realized top-line revenue before returns (unit_selling_price_gbp * quantity)
+sales_transactions.csv,cogs_gbp,Float,Total Cost of Goods Sold (unit_cost_gbp * quantity)
+returns_log.csv,return_id,String (PK),Unique return authorization ID
+returns_log.csv,transaction_line_id,String (FK),Links directly to original purchase line in sales_transactions.csv
+returns_log.csv,order_id,String,Original order ID
+returns_log.csv,sku_id,String (FK),Returned SKU
+returns_log.csv,store_id,String (FK),Original channel/store of purchase
+returns_log.csv,return_date,Date (YYYY-MM-DD),Date item was returned
+returns_log.csv,days_since_purchase,Integer,Return lag in days
+returns_log.csv,returned_qty,Integer,Units returned
+returns_log.csv,refund_amount_gbp,Float,GBP value refunded to customer
+returns_log.csv,return_reason,String,"Customer-stated reason (Size Too Small, Size Too Large, Fit, Defective, etc.)"
+returns_log.csv,item_condition,String,"Warehouse QC grading (Restockable - A Grade, Refurbish, Damaged)"
+inventory_snapshot.csv,snapshot_id,String (PK),Unique inventory snapshot row ID
+inventory_snapshot.csv,snapshot_date,Date (YYYY-MM-DD),Point-in-time stock count date (2026-10-31)
+inventory_snapshot.csv,store_id,String (FK),Location/warehouse ID
+inventory_snapshot.csv,sku_id,String (FK),SKU identifier
+inventory_snapshot.csv,stock_on_hand_units,Integer,Available physical units in stock (0 = Stockout)
+inventory_snapshot.csv,stock_on_order_units,Integer,Units currently in transit / open PO from supplier
+inventory_snapshot.csv,reorder_point_units,Integer,Minimum safety stock threshold triggering replenishment
+inventory_snapshot.csv,trailing_30d_units_sold,Integer,Units sold at that location over the prior 30 days
+inventory_snapshot.csv,inventory_valuation_cost_gbp,Float,Stock on hand valued at landed unit cost
+inventory_snapshot.csv,inventory_valuation_retail_gbp,Float,Stock on hand valued at full RRP

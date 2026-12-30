@@ -1,0 +1,1201 @@
+customer_id,customer_name,loyalty_tier,age_bracket,city,acquisition_channel,signup_date,marketing_opt_in
+CUST-00001,Isla Clarke,Guest / Non-Member,18-24,London,In-Store POS,25-09-2022,No
+CUST-00002,Grace Davies,Silver,25-34,Liverpool,Instagram / TikTok Ads,31-01-2026,Yes
+CUST-00003,Grace Cooper,Bronze,25-34,Manchester,Paid Search,06-09-2023,Yes
+CUST-00004,Isla Patel,Silver,35-44,Brighton,Instagram / TikTok Ads,26-01-2023,No
+CUST-00005,Thomas Clarke,Bronze,18-24,London,In-Store POS,29-07-2022,Yes
+CUST-00006,Lucas Taylor,Guest / Non-Member,35-44,Edinburgh,In-Store POS,13-03-2023,Yes
+CUST-00007,Kwame Okafor,Guest / Non-Member,45-54,London,Instagram / TikTok Ads,08-03-2026,Yes
+CUST-00008,Daniel King,Gold VIP,25-34,Oxford,Organic Search,11-03-2022,No
+CUST-00009,Grace Adeyemi,Bronze,18-24,Edinburgh,Organic Search,24-08-2025,Yes
+CUST-00010,Isla Singh,Guest / Non-Member,35-44,Glasgow,Email / Referral,14-03-2023,Yes
+CUST-00011,Ava Morgan,Guest / Non-Member,25-34,London,Email / Referral,23-04-2026,Yes
+CUST-00012,Freya Okafor,Silver,25-34,Leeds,In-Store POS,17-01-2023,No
+CUST-00013,Amara Walker,Gold VIP,35-44,Brighton,In-Store POS,10-02-2026,Yes
+CUST-00014,Leo Walker,Guest / Non-Member,35-44,London,Organic Search,12-04-2023,Yes
+CUST-00015,Oscar Singh,Bronze,55+,Edinburgh,Instagram / TikTok Ads,25-02-2022,Yes
+CUST-00016,Ava Johnson,Guest / Non-Member,18-24,Liverpool,In-Store POS,12-10-2026,Yes
+CUST-00017,Harry Walker,Silver,25-34,Birmingham,Instagram / TikTok Ads,02-05-2022,No
+CUST-00018,Charlotte Jones,Silver,18-24,Birmingham,Email / Referral,05-03-2025,No
+CUST-00019,Samuel Cooper,Bronze,18-24,Cambridge,Organic Search,28-05-2022,Yes
+CUST-00020,Olivia Okafor,Bronze,35-44,Liverpool,In-Store POS,16-10-2022,Yes
+CUST-00021,Tunde Wright,Bronze,35-44,London,Organic Search,24-12-2025,Yes
+CUST-00022,Isla Green,Guest / Non-Member,25-34,Cambridge,In-Store POS,07-02-2026,Yes
+CUST-00023,Chloe Khan,Silver,18-24,Birmingham,In-Store POS,22-10-2024,No
+CUST-00024,Grace Johnson,Bronze,35-44,Birmingham,Instagram / TikTok Ads,15-01-2023,Yes
+CUST-00025,Tunde Cooper,Silver,18-24,London,Organic Search,07-04-2024,Yes
+CUST-00026,Daniel Clarke,Guest / Non-Member,35-44,Birmingham,Email / Referral,03-06-2022,No
+CUST-00027,Leo Thompson,Bronze,25-34,Cambridge,Organic Search,15-08-2022,Yes
+CUST-00028,Noah Williams,Bronze,18-24,London,Instagram / TikTok Ads,10-11-2022,Yes
+CUST-00029,Tunde Evans,Guest / Non-Member,25-34,London,In-Store POS,29-07-2022,Yes
+CUST-00030,Amara Khan,Gold VIP,18-24,Brighton,Email / Referral,08-08-2026,No
+CUST-00031,Chloe Cooper,Silver,35-44,Brighton,Organic Search,25-05-2024,No
+CUST-00032,Lucas Lewis,Silver,18-24,London,Instagram / TikTok Ads,27-07-2022,Yes
+CUST-00033,Harry Patel,Gold VIP,25-34,Leeds,Instagram / TikTok Ads,20-07-2026,Yes
+CUST-00034,Alexander Singh,Silver,18-24,Bristol,Paid Search,13-02-2022,Yes
+CUST-00035,Harry Wilson,Bronze,55+,Brighton,Email / Referral,05-11-2022,No
+CUST-00036,Jack Davies,Bronze,18-24,Liverpool,Organic Search,01-02-2025,No
+CUST-00037,George Robinson,Silver,35-44,Manchester,In-Store POS,23-06-2022,Yes
+CUST-00038,Chloe Wilson,Guest / Non-Member,45-54,Birmingham,Email / Referral,21-06-2025,No
+CUST-00039,Leo Walker,Guest / Non-Member,25-34,Manchester,Instagram / TikTok Ads,08-04-2024,Yes
+CUST-00040,Jack Wilson,Gold VIP,18-24,Liverpool,In-Store POS,30-07-2026,Yes
+CUST-00041,Lucas Jones,Silver,18-24,Bristol,In-Store POS,21-11-2022,Yes
+CUST-00042,Liam Clarke,Silver,25-34,Liverpool,Instagram / TikTok Ads,25-03-2022,Yes
+CUST-00043,Thomas Brown,Silver,18-24,Leeds,Organic Search,29-07-2026,No
+CUST-00044,Daniel Taylor,Bronze,18-24,,Instagram / TikTok Ads,23-07-2023,No
+CUST-00045,Tunde Clarke,Bronze,18-24,Liverpool,Instagram / TikTok Ads,21-04-2025,Yes
+CUST-00046,Oliver Williams,Bronze,25-34,Manchester,Instagram / TikTok Ads,23-04-2022,No
+CUST-00047,Daniel Jackson,Bronze,25-34,Oxford,Organic Search,04-04-2025,Yes
+CUST-00048,Tunde Williams,Guest / Non-Member,35-44,Bristol,Instagram / TikTok Ads,21-07-2024,Yes
+CUST-00049,Chloe Harris,Bronze,25-34,Manchester,Paid Search,08-08-2026,Yes
+CUST-00050,Maya King,Silver,18-24,London,In-Store POS,24-05-2026,Yes
+CUST-00051,Lucas Walker,Bronze,25-34,Edinburgh,Instagram / TikTok Ads,19-06-2023,Yes
+CUST-00052,Amara Roberts,Bronze,25-34,,Email / Referral,07-05-2025,No
+CUST-00053,Alexander Smith,Silver,18-24,Manchester,Instagram / TikTok Ads,10-02-2026,No
+CUST-00054,Liam Clarke,Silver,45-54,Leeds,Instagram / TikTok Ads,03-03-2025,Yes
+CUST-00055,Leo Adeyemi,Bronze,25-34,Glasgow,Instagram / TikTok Ads,06-07-2024,Yes
+CUST-00056,Zainab Harris,Silver,35-44,Manchester,Organic Search,06-11-2024,No
+CUST-00057,Samuel Wilson,Silver,25-34,Edinburgh,Email / Referral,13-11-2023,No
+CUST-00058,Hannah Thompson,Silver,18-24,Manchester,Instagram / TikTok Ads,22-09-2022,Yes
+CUST-00059,Amara Adeyemi,Bronze,45-54,Cambridge,In-Store POS,06-09-2022,Yes
+CUST-00060,Daniel Green,Silver,18-24,London,Organic Search,25-07-2026,Yes
+CUST-00061,Daniel White,Guest / Non-Member,45-54,London,In-Store POS,16-07-2026,Yes
+CUST-00062,Samuel Patel,Guest / Non-Member,35-44,Birmingham,In-Store POS,03-02-2022,No
+CUST-00063,Amara Taylor,Silver,55+,Birmingham,Instagram / TikTok Ads,09-06-2025,Yes
+CUST-00064,Daniel Johnson,Bronze,25-34,Bristol,Instagram / TikTok Ads,23-01-2025,Yes
+CUST-00065,Daniel Morgan,Gold VIP,35-44,London,In-Store POS,26-04-2024,Yes
+CUST-00066,Ava Adeyemi,Bronze,55+,Manchester,Email / Referral,10-01-2026,Yes
+CUST-00067,Amelia Hughes,Bronze,25-34,Birmingham,Organic Search,31-07-2023,Yes
+CUST-00068,Harry Adeyemi,Bronze,35-44,Leeds,Organic Search,05-08-2025,Yes
+CUST-00069,Daniel Brown,Gold VIP,18-24,Edinburgh,Instagram / TikTok Ads,15-09-2025,Yes
+CUST-00070,Kwame White,Silver,25-34,,In-Store POS,18-03-2025,Yes
+CUST-00071,Daniel Davies,Bronze,35-44,Birmingham,Email / Referral,01-06-2025,No
+CUST-00072,Ava Roberts,Guest / Non-Member,35-44,Birmingham,Instagram / TikTok Ads,26-12-2023,Yes
+CUST-00073,Oliver Cooper,Silver,35-44,Cambridge,In-Store POS,27-11-2025,Yes
+CUST-00074,Tunde Taylor,Guest / Non-Member,35-44,London,Instagram / TikTok Ads,03-08-2025,Yes
+CUST-00075,Grace Jackson,Bronze,18-24,Glasgow,Email / Referral,22-07-2023,Yes
+CUST-00076,Charlotte Green,Bronze,35-44,Manchester,In-Store POS,25-12-2025,No
+CUST-00077,Amelia Lee,Silver,25-34,Liverpool,Instagram / TikTok Ads,25-07-2024,No
+CUST-00078,Charlotte Adeyemi,Guest / Non-Member,45-54,London,Paid Search,25-11-2025,Yes
+CUST-00079,Ava Taylor,Gold VIP,25-34,Liverpool,Instagram / TikTok Ads,11-08-2026,Yes
+CUST-00080,Amelia Thompson,Guest / Non-Member,25-34,Bristol,Organic Search,04-05-2024,Yes
+CUST-00081,Alexander Davies,Bronze,25-34,Glasgow,In-Store POS,02-07-2023,Yes
+CUST-00082,Thomas White,Silver,25-34,London,Instagram / TikTok Ads,07-08-2025,Yes
+CUST-00083,Harry Patel,Guest / Non-Member,45-54,London,Email / Referral,03-12-2022,No
+CUST-00084,Maya Cooper,Silver,18-24,Birmingham,Paid Search,06-02-2026,Yes
+CUST-00085,Leo Evans,Bronze,25-34,Glasgow,Email / Referral,22-04-2023,No
+CUST-00086,Ava Cooper,Silver,25-34,Manchester,Instagram / TikTok Ads,20-08-2023,Yes
+CUST-00087,Mia Walker,Silver,25-34,Glasgow,Organic Search,03-07-2023,No
+CUST-00088,Noah Singh,Gold VIP,55+,London,Organic Search,08-10-2023,No
+CUST-00089,Oliver Cooper,Bronze,18-24,Birmingham,Email / Referral,14-12-2022,Yes
+CUST-00090,Oliver Evans,Gold VIP,25-34,London,Instagram / TikTok Ads,13-10-2025,Yes
+CUST-00091,Chloe Morgan,Gold VIP,25-34,Manchester,Email / Referral,10-06-2025,No
+CUST-00092,Sophia Singh,Silver,25-34,Manchester,Organic Search,02-05-2023,No
+CUST-00093,Amara Morgan,Silver,25-34,Glasgow,In-Store POS,26-05-2023,Yes
+CUST-00094,Noah White,Guest / Non-Member,18-24,Edinburgh,Instagram / TikTok Ads,08-11-2022,Yes
+CUST-00095,Thomas Brown,Guest / Non-Member,35-44,Edinburgh,Instagram / TikTok Ads,14-05-2025,No
+CUST-00096,Ava White,Gold VIP,55+,Birmingham,Instagram / TikTok Ads,04-01-2026,Yes
+CUST-00097,Maya Robinson,Silver,25-34,London,Organic Search,06-06-2025,Yes
+CUST-00098,Amara Jackson,Bronze,25-34,London,Organic Search,04-06-2026,Yes
+CUST-00099,Amara Green,Guest / Non-Member,55+,Manchester,Organic Search,22-04-2022,Yes
+CUST-00100,Thomas Hughes,Guest / Non-Member,18-24,Glasgow,Organic Search,12-09-2024,Yes
+CUST-00101,Noah King,Bronze,25-34,Bristol,Organic Search,03-03-2025,Yes
+CUST-00102,Tariq Cooper,Bronze,35-44,London,Organic Search,15-05-2022,Yes
+CUST-00103,Isla Watson,Guest / Non-Member,18-24,Liverpool,Instagram / TikTok Ads,10-04-2023,Yes
+CUST-00104,Isla Johnson,Guest / Non-Member,45-54,London,Organic Search,21-08-2025,Yes
+CUST-00105,Alexander Watson,Bronze,18-24,London,In-Store POS,21-12-2025,No
+CUST-00106,Tunde Patel,Gold VIP,35-44,London,Instagram / TikTok Ads,25-11-2025,Yes
+CUST-00107,Zainab Harris,Silver,55+,Edinburgh,In-Store POS,21-02-2022,No
+CUST-00108,Zainab Roberts,Silver,18-24,London,Instagram / TikTok Ads,07-04-2023,Yes
+CUST-00109,Liam Wright,Bronze,18-24,Manchester,Instagram / TikTok Ads,20-10-2022,Yes
+CUST-00110,Kwame Robinson,Guest / Non-Member,45-54,Manchester,Organic Search,31-01-2024,Yes
+CUST-00111,Oscar Davies,Bronze,25-34,London,Instagram / TikTok Ads,26-09-2023,Yes
+CUST-00112,Noah Walker,Gold VIP,45-54,Liverpool,Paid Search,25-01-2024,Yes
+CUST-00113,Zainab Davies,Gold VIP,18-24,Manchester,Email / Referral,17-12-2022,No
+CUST-00114,Grace Cooper,Guest / Non-Member,35-44,Birmingham,In-Store POS,05-12-2023,Yes
+CUST-00115,Sophia Harris,Bronze,18-24,London,Organic Search,03-02-2023,Yes
+CUST-00116,Grace Lee,Guest / Non-Member,18-24,Cambridge,Instagram / TikTok Ads,19-03-2024,Yes
+CUST-00117,Daniel White,Bronze,18-24,Birmingham,In-Store POS,25-04-2024,No
+CUST-00118,Thomas White,Bronze,25-34,Manchester,Organic Search,15-08-2022,No
+CUST-00119,Amelia Green,Bronze,45-54,London,Organic Search,04-12-2022,Yes
+CUST-00120,George King,Bronze,18-24,Cambridge,Organic Search,29-04-2024,Yes
+CUST-00121,Daniel Smith,Guest / Non-Member,18-24,Cambridge,Organic Search,27-05-2024,No
+CUST-00122,Tariq Brown,Guest / Non-Member,25-34,London,Organic Search,15-03-2023,Yes
+CUST-00123,Charlotte Watson,Guest / Non-Member,35-44,Cambridge,Instagram / TikTok Ads,10-07-2024,Yes
+CUST-00124,Amara Jones,Guest / Non-Member,35-44,Leeds,Instagram / TikTok Ads,19-01-2026,Yes
+CUST-00125,Noah Lewis,Guest / Non-Member,25-34,Manchester,In-Store POS,29-09-2023,No
+CUST-00126,Jack Clarke,Bronze,18-24,Bristol,In-Store POS,15-01-2022,Yes
+CUST-00127,Grace Jackson,Guest / Non-Member,25-34,Leeds,Paid Search,19-09-2022,No
+CUST-00128,Noah Singh,Bronze,18-24,London,Email / Referral,22-01-2023,Yes
+CUST-00129,Amelia Khan,Guest / Non-Member,25-34,Cambridge,Paid Search,22-07-2022,Yes
+CUST-00130,Liam Walker,Silver,25-34,Brighton,Organic Search,05-08-2026,No
+CUST-00131,Thomas Cooper,Bronze,18-24,Manchester,Instagram / TikTok Ads,01-09-2025,No
+CUST-00132,Isla Cooper,Guest / Non-Member,18-24,London,Organic Search,07-04-2023,Yes
+CUST-00133,Samuel Wright,Silver,18-24,Edinburgh,In-Store POS,10-11-2024,Yes
+CUST-00134,Mia Jones,Silver,25-34,Manchester,Instagram / TikTok Ads,11-09-2023,Yes
+CUST-00135,Maya Lee,Bronze,25-34,Glasgow,Email / Referral,02-07-2024,No
+CUST-00136,Charlotte Cooper,Silver,18-24,London,In-Store POS,15-03-2026,No
+CUST-00137,Amara Hughes,Bronze,25-34,London,Organic Search,27-06-2023,Yes
+CUST-00138,Tunde Thompson,Gold VIP,25-34,Manchester,Organic Search,03-10-2024,No
+CUST-00139,Noah Patel,Gold VIP,25-34,London,In-Store POS,10-06-2025,Yes
+CUST-00140,Sophia Okafor,Bronze,18-24,Leeds,Instagram / TikTok Ads,23-06-2025,Yes
+CUST-00141,Zainab Lewis,Silver,25-34,London,Paid Search,07-06-2026,Yes
+CUST-00142,Tariq Robinson,Gold VIP,45-54,London,Organic Search,07-05-2024,Yes
+CUST-00143,Sophia Williams,Bronze,35-44,London,Organic Search,11-01-2025,Yes
+CUST-00144,Harry Morgan,Gold VIP,25-34,London,Instagram / TikTok Ads,29-10-2022,Yes
+CUST-00145,George Davies,Gold VIP,25-34,Leeds,Instagram / TikTok Ads,06-03-2026,Yes
+CUST-00146,Noah Evans,Gold VIP,35-44,London,Instagram / TikTok Ads,29-09-2026,Yes
+CUST-00147,Alexander Wilson,Silver,35-44,London,Instagram / TikTok Ads,19-08-2026,No
+CUST-00148,Kwame Cooper,Silver,35-44,London,Instagram / TikTok Ads,30-12-2024,No
+CUST-00149,Kwame Lee,Guest / Non-Member,25-34,London,In-Store POS,07-05-2025,Yes
+CUST-00150,Tariq White,Bronze,25-34,London,In-Store POS,29-10-2024,Yes
+CUST-00151,Jack Smith,Silver,35-44,London,Email / Referral,05-02-2026,Yes
+CUST-00152,Alexander Evans,Silver,18-24,Manchester,In-Store POS,17-07-2023,Yes
+CUST-00153,Amelia Brown,Guest / Non-Member,45-54,London,Instagram / TikTok Ads,26-09-2022,Yes
+CUST-00154,Olivia Green,Bronze,18-24,Bristol,Organic Search,22-02-2025,Yes
+CUST-00155,Tariq Harris,Bronze,18-24,Birmingham,Instagram / TikTok Ads,04-12-2022,Yes
+CUST-00156,Kwame Jones,Gold VIP,25-34,London,Organic Search,26-09-2026,Yes
+CUST-00157,Kwame Martin,Silver,25-34,London,Organic Search,02-12-2025,No
+CUST-00158,Leo Martin,Bronze,35-44,London,Paid Search,23-02-2022,Yes
+CUST-00159,Sophia Lee,Bronze,18-24,London,In-Store POS,20-06-2025,Yes
+CUST-00160,Sophia Singh,Guest / Non-Member,35-44,Manchester,In-Store POS,03-01-2023,Yes
+CUST-00161,Amara Green,Guest / Non-Member,35-44,Glasgow,Paid Search,24-05-2026,No
+CUST-00162,Oscar Martin,Guest / Non-Member,18-24,Manchester,In-Store POS,26-01-2022,Yes
+CUST-00163,Jack Wilson,Guest / Non-Member,25-34,Cambridge,Paid Search,03-12-2022,Yes
+CUST-00164,Olivia Singh,Guest / Non-Member,35-44,London,In-Store POS,13-07-2026,Yes
+CUST-00165,Jack Green,Bronze,18-24,London,In-Store POS,25-11-2024,Yes
+CUST-00166,Olivia King,Silver,18-24,Leeds,Instagram / TikTok Ads,21-03-2023,Yes
+CUST-00167,Hannah Jackson,Guest / Non-Member,55+,Leeds,Email / Referral,28-01-2026,Yes
+CUST-00168,Lucas Khan,Gold VIP,25-34,Liverpool,In-Store POS,01-08-2026,No
+CUST-00169,Freya Williams,Silver,35-44,Birmingham,Instagram / TikTok Ads,14-05-2023,No
+CUST-00170,Harry Clarke,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,25-02-2022,Yes
+CUST-00171,Oliver Lewis,Guest / Non-Member,35-44,London,Instagram / TikTok Ads,13-08-2025,Yes
+CUST-00172,Amara Thompson,Gold VIP,35-44,Glasgow,In-Store POS,06-02-2022,No
+CUST-00173,Samuel Martin,Gold VIP,35-44,Bristol,Instagram / TikTok Ads,18-06-2022,Yes
+CUST-00174,Chloe Martin,Guest / Non-Member,35-44,London,Organic Search,03-09-2023,Yes
+CUST-00175,Harry Singh,Silver,25-34,Oxford,In-Store POS,13-03-2024,No
+CUST-00176,Daniel King,Bronze,18-24,Brighton,Instagram / TikTok Ads,26-08-2026,Yes
+CUST-00177,Olivia Watson,Gold VIP,18-24,London,Paid Search,16-04-2024,Yes
+CUST-00178,Harry Robinson,Bronze,25-34,Edinburgh,Instagram / TikTok Ads,12-02-2024,Yes
+CUST-00179,Tunde White,Silver,25-34,London,Organic Search,15-09-2024,No
+CUST-00180,Tariq Morgan,Silver,18-24,Glasgow,Instagram / TikTok Ads,31-01-2022,No
+CUST-00181,Maya Roberts,Guest / Non-Member,45-54,Liverpool,Organic Search,31-10-2023,Yes
+CUST-00182,Thomas Jackson,Bronze,25-34,London,Organic Search,22-01-2022,Yes
+CUST-00183,Harry Davies,Guest / Non-Member,25-34,London,Organic Search,30-11-2025,No
+CUST-00184,Amelia Robinson,Silver,45-54,Glasgow,In-Store POS,31-08-2022,Yes
+CUST-00185,Noah Brown,Gold VIP,18-24,Edinburgh,In-Store POS,11-11-2024,Yes
+CUST-00186,George Thompson,Guest / Non-Member,25-34,Birmingham,Organic Search,18-07-2022,No
+CUST-00187,Charlotte Brown,Silver,25-34,London,Instagram / TikTok Ads,26-10-2022,Yes
+CUST-00188,Noah Brown,Bronze,25-34,Leeds,Instagram / TikTok Ads,05-06-2023,Yes
+CUST-00189,Amelia Morgan,Bronze,25-34,Glasgow,Instagram / TikTok Ads,03-09-2026,Yes
+CUST-00190,Noah Walker,Guest / Non-Member,18-24,Bristol,Organic Search,16-05-2024,No
+CUST-00191,Tariq Clarke,Silver,25-34,London,Organic Search,25-09-2024,Yes
+CUST-00192,Chloe Okafor,Guest / Non-Member,25-34,London,Organic Search,24-05-2024,Yes
+CUST-00193,Amelia Khan,Bronze,35-44,Brighton,Organic Search,21-06-2024,Yes
+CUST-00194,Sophia Jackson,Bronze,25-34,Manchester,Paid Search,22-03-2026,Yes
+CUST-00195,Tariq Morgan,Gold VIP,45-54,Cambridge,In-Store POS,06-10-2022,No
+CUST-00196,Olivia Walker,Bronze,35-44,Glasgow,In-Store POS,29-08-2022,Yes
+CUST-00197,Alexander Taylor,Silver,25-34,Cambridge,Paid Search,28-07-2026,No
+CUST-00198,Mia Clarke,Gold VIP,35-44,Edinburgh,Instagram / TikTok Ads,17-07-2024,Yes
+CUST-00199,Olivia Khan,Gold VIP,35-44,Leeds,In-Store POS,16-02-2025,Yes
+CUST-00200,Jack Brown,Silver,25-34,Leeds,Email / Referral,28-12-2022,Yes
+CUST-00201,Daniel Okafor,Guest / Non-Member,25-34,Cambridge,In-Store POS,03-10-2026,Yes
+CUST-00202,Sophia Jones,Bronze,18-24,London,Email / Referral,21-06-2022,Yes
+CUST-00203,Lucas Williams,Guest / Non-Member,45-54,Edinburgh,In-Store POS,07-11-2022,Yes
+CUST-00204,Grace Green,Silver,25-34,Oxford,Instagram / TikTok Ads,30-12-2022,Yes
+CUST-00205,Kwame Martin,Bronze,18-24,Brighton,Instagram / TikTok Ads,30-01-2022,Yes
+CUST-00206,Mia Wilson,Bronze,25-34,Oxford,Organic Search,14-11-2022,Yes
+CUST-00207,Isla Robinson,Guest / Non-Member,25-34,Bristol,In-Store POS,08-10-2023,No
+CUST-00208,Liam Patel,Gold VIP,25-34,Manchester,Email / Referral,26-02-2026,Yes
+CUST-00209,Oliver Jackson,Guest / Non-Member,25-34,Bristol,Instagram / TikTok Ads,11-04-2022,Yes
+CUST-00210,Thomas Green,Bronze,35-44,London,Instagram / TikTok Ads,11-01-2025,No
+CUST-00211,Jack Singh,Guest / Non-Member,35-44,Cambridge,Instagram / TikTok Ads,31-08-2022,No
+CUST-00212,Olivia Wright,Silver,35-44,Glasgow,Instagram / TikTok Ads,06-12-2022,Yes
+CUST-00213,Tunde Morgan,Bronze,55+,London,Instagram / TikTok Ads,19-10-2025,No
+CUST-00214,Tariq Green,Guest / Non-Member,25-34,Edinburgh,Email / Referral,05-01-2024,No
+CUST-00215,Maya Hughes,Guest / Non-Member,25-34,Leeds,In-Store POS,03-07-2026,Yes
+CUST-00216,Zainab Singh,Silver,35-44,Edinburgh,Organic Search,12-02-2024,Yes
+CUST-00217,George Khan,Silver,35-44,London,Instagram / TikTok Ads,25-01-2026,No
+CUST-00218,Tunde Johnson,Guest / Non-Member,45-54,Liverpool,Organic Search,28-11-2025,Yes
+CUST-00219,Zainab Okafor,Silver,25-34,Birmingham,Paid Search,26-04-2022,No
+CUST-00220,Sophia Evans,Guest / Non-Member,45-54,Leeds,Email / Referral,08-10-2026,Yes
+CUST-00221,Daniel Morgan,Gold VIP,25-34,London,Organic Search,13-05-2022,Yes
+CUST-00222,Isla Clarke,Bronze,18-24,Brighton,Instagram / TikTok Ads,05-07-2026,Yes
+CUST-00223,George Cooper,Silver,45-54,London,Instagram / TikTok Ads,26-09-2024,Yes
+CUST-00224,Amara Singh,Bronze,25-34,Leeds,Paid Search,09-10-2026,Yes
+CUST-00225,Amelia Lee,Silver,45-54,Cambridge,In-Store POS,30-07-2022,No
+CUST-00226,Alexander Watson,Guest / Non-Member,35-44,London,In-Store POS,16-11-2024,Yes
+CUST-00227,Tariq Singh,Guest / Non-Member,45-54,Manchester,Instagram / TikTok Ads,21-06-2022,Yes
+CUST-00228,Samuel Green,Bronze,25-34,London,Instagram / TikTok Ads,15-10-2022,Yes
+CUST-00229,Thomas Jackson,Silver,55+,London,Instagram / TikTok Ads,29-07-2022,Yes
+CUST-00230,Daniel Morgan,Guest / Non-Member,35-44,London,Organic Search,02-05-2025,Yes
+CUST-00231,Oliver Brown,Bronze,35-44,Cambridge,In-Store POS,18-12-2022,No
+CUST-00232,Daniel Wilson,Guest / Non-Member,18-24,London,Paid Search,14-09-2025,No
+CUST-00233,Hannah Cooper,Silver,55+,London,Organic Search,23-05-2022,No
+CUST-00234,Freya Lewis,Guest / Non-Member,35-44,Liverpool,Paid Search,31-03-2022,Yes
+CUST-00235,Lucas Lee,Silver,18-24,Manchester,Instagram / TikTok Ads,16-10-2025,No
+CUST-00236,Jack Jackson,Guest / Non-Member,35-44,Oxford,Email / Referral,20-02-2024,No
+CUST-00237,Tunde Martin,Bronze,25-34,London,Organic Search,22-04-2024,Yes
+CUST-00238,Jack Morgan,Guest / Non-Member,25-34,Leeds,Instagram / TikTok Ads,28-12-2022,Yes
+CUST-00239,Amara Walker,Gold VIP,25-34,Leeds,Instagram / TikTok Ads,10-01-2026,Yes
+CUST-00240,Zainab Khan,Bronze,18-24,Liverpool,Email / Referral,20-02-2026,Yes
+CUST-00241,Chloe Adeyemi,Guest / Non-Member,18-24,Glasgow,Organic Search,02-11-2025,Yes
+CUST-00242,Sophia Harris,Silver,45-54,Bristol,Paid Search,04-01-2022,Yes
+CUST-00243,Daniel Cooper,Guest / Non-Member,45-54,London,Email / Referral,28-02-2026,Yes
+CUST-00244,Freya Johnson,Gold VIP,18-24,Edinburgh,Instagram / TikTok Ads,16-07-2024,Yes
+CUST-00245,Hannah Clarke,Gold VIP,25-34,Birmingham,In-Store POS,11-11-2025,Yes
+CUST-00246,Leo Johnson,Guest / Non-Member,18-24,London,In-Store POS,30-07-2026,Yes
+CUST-00247,Lucas Lewis,Bronze,25-34,Birmingham,Instagram / TikTok Ads,22-10-2024,Yes
+CUST-00248,Ava Roberts,Guest / Non-Member,25-34,London,Email / Referral,18-02-2023,Yes
+CUST-00249,Alexander Evans,Bronze,55+,London,In-Store POS,22-06-2024,No
+CUST-00250,Daniel Jones,Silver,35-44,Birmingham,Organic Search,08-07-2026,Yes
+CUST-00251,Mia Thompson,Gold VIP,25-34,London,In-Store POS,25-04-2023,No
+CUST-00252,Noah Roberts,Guest / Non-Member,25-34,Birmingham,Organic Search,11-02-2026,Yes
+CUST-00253,Amelia Harris,Bronze,25-34,Oxford,Organic Search,29-10-2025,Yes
+CUST-00254,Amara Lee,Guest / Non-Member,18-24,Bristol,Instagram / TikTok Ads,18-05-2024,No
+CUST-00255,Tariq Smith,Guest / Non-Member,25-34,Manchester,Instagram / TikTok Ads,24-06-2025,Yes
+CUST-00256,Lucas Robinson,Silver,25-34,Leeds,Paid Search,08-10-2025,Yes
+CUST-00257,Alexander White,Silver,25-34,Bristol,Instagram / TikTok Ads,26-10-2022,Yes
+CUST-00258,Chloe Johnson,Guest / Non-Member,25-34,Manchester,Organic Search,15-05-2026,No
+CUST-00259,Kwame Clarke,Bronze,25-34,London,Paid Search,17-08-2022,Yes
+CUST-00260,Oscar Johnson,Bronze,55+,Brighton,Instagram / TikTok Ads,25-06-2025,Yes
+CUST-00261,Lucas White,Bronze,18-24,London,Instagram / TikTok Ads,12-08-2022,No
+CUST-00262,Grace White,Bronze,18-24,London,Instagram / TikTok Ads,04-07-2024,Yes
+CUST-00263,Freya Watson,Guest / Non-Member,25-34,London,In-Store POS,05-05-2022,No
+CUST-00264,Isla Johnson,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,16-04-2022,No
+CUST-00265,Kwame Walker,Gold VIP,18-24,Leeds,Paid Search,23-06-2026,Yes
+CUST-00266,Charlotte King,Bronze,45-54,Oxford,Email / Referral,24-11-2022,Yes
+CUST-00267,Olivia King,Silver,35-44,London,Organic Search,28-10-2024,Yes
+CUST-00268,Alexander Evans,Bronze,45-54,London,Instagram / TikTok Ads,19-01-2024,No
+CUST-00269,Liam Roberts,Silver,25-34,Edinburgh,Instagram / TikTok Ads,29-08-2024,No
+CUST-00270,Tariq Lee,Gold VIP,18-24,Birmingham,Instagram / TikTok Ads,29-09-2024,No
+CUST-00271,Maya Singh,Bronze,18-24,London,Instagram / TikTok Ads,20-03-2022,Yes
+CUST-00272,Hannah Roberts,Gold VIP,25-34,Manchester,In-Store POS,06-12-2025,Yes
+CUST-00273,Tariq Smith,Silver,25-34,Leeds,Instagram / TikTok Ads,27-06-2026,Yes
+CUST-00274,Oliver Okafor,Gold VIP,55+,London,Paid Search,27-08-2026,Yes
+CUST-00275,Grace Morgan,Gold VIP,18-24,Edinburgh,In-Store POS,29-05-2024,No
+CUST-00276,Sophia Singh,Bronze,35-44,London,In-Store POS,17-05-2025,Yes
+CUST-00277,Isla Khan,Guest / Non-Member,25-34,Leeds,In-Store POS,17-06-2023,Yes
+CUST-00278,Mia Adeyemi,Bronze,25-34,Manchester,Instagram / TikTok Ads,28-12-2024,Yes
+CUST-00279,Charlotte Brown,Bronze,45-54,Oxford,Organic Search,14-05-2023,No
+CUST-00280,Charlotte Singh,Guest / Non-Member,18-24,Birmingham,In-Store POS,21-08-2024,No
+CUST-00281,Amara Johnson,Silver,18-24,Cambridge,Instagram / TikTok Ads,23-07-2026,Yes
+CUST-00282,Jack Jones,Guest / Non-Member,25-34,London,Email / Referral,23-08-2024,Yes
+CUST-00283,Kwame Davies,Bronze,25-34,Glasgow,In-Store POS,25-10-2023,No
+CUST-00284,Hannah Harris,Bronze,45-54,London,Email / Referral,01-12-2022,No
+CUST-00285,Freya Wilson,Silver,25-34,Edinburgh,Instagram / TikTok Ads,01-12-2024,Yes
+CUST-00286,Olivia Thompson,Guest / Non-Member,25-34,Brighton,In-Store POS,19-01-2023,Yes
+CUST-00287,Amelia Johnson,Bronze,25-34,London,Paid Search,02-10-2026,Yes
+CUST-00288,Oliver Jackson,Bronze,45-54,Manchester,In-Store POS,14-12-2022,No
+CUST-00289,Hannah Johnson,Bronze,25-34,Brighton,Organic Search,26-02-2023,No
+CUST-00290,Ava Jackson,Bronze,18-24,London,Organic Search,01-02-2024,Yes
+CUST-00291,Oliver Johnson,Silver,35-44,Cambridge,Instagram / TikTok Ads,16-12-2024,Yes
+CUST-00292,Thomas Harris,Silver,25-34,Manchester,In-Store POS,23-10-2024,Yes
+CUST-00293,Oscar Harris,Silver,45-54,Bristol,Organic Search,08-03-2025,No
+CUST-00294,Liam Roberts,Bronze,55+,Cambridge,Email / Referral,17-11-2025,Yes
+CUST-00295,Maya Brown,Silver,18-24,Liverpool,Organic Search,10-05-2022,Yes
+CUST-00296,Alexander Jones,Silver,25-34,London,Organic Search,30-12-2023,No
+CUST-00297,Maya Patel,Silver,18-24,Oxford,In-Store POS,08-02-2026,No
+CUST-00298,Grace Adeyemi,Guest / Non-Member,18-24,Birmingham,In-Store POS,12-01-2023,Yes
+CUST-00299,Tunde Williams,Bronze,35-44,Brighton,In-Store POS,12-02-2023,Yes
+CUST-00300,Sophia Lee,Guest / Non-Member,55+,Oxford,Instagram / TikTok Ads,20-05-2023,Yes
+CUST-00301,Kwame Thompson,Guest / Non-Member,25-34,Oxford,Email / Referral,18-07-2022,Yes
+CUST-00302,Sophia Jackson,Guest / Non-Member,18-24,Leeds,Instagram / TikTok Ads,11-03-2023,Yes
+CUST-00303,Liam Patel,Silver,25-34,Manchester,In-Store POS,20-01-2024,Yes
+CUST-00304,Samuel Walker,Guest / Non-Member,55+,London,Instagram / TikTok Ads,04-07-2023,Yes
+CUST-00305,Harry Green,Guest / Non-Member,25-34,Bristol,Organic Search,08-11-2025,No
+CUST-00306,Tunde Jackson,Gold VIP,25-34,London,Paid Search,13-10-2025,No
+CUST-00307,Mia Okafor,Silver,35-44,Birmingham,Instagram / TikTok Ads,16-05-2026,Yes
+CUST-00308,Chloe Smith,Silver,35-44,Glasgow,Organic Search,28-08-2026,Yes
+CUST-00309,Lucas Khan,Gold VIP,25-34,Glasgow,Email / Referral,21-03-2026,Yes
+CUST-00310,Chloe Green,Guest / Non-Member,18-24,Edinburgh,Instagram / TikTok Ads,14-04-2025,Yes
+CUST-00311,Jack Jackson,Guest / Non-Member,25-34,Manchester,Instagram / TikTok Ads,03-06-2023,No
+CUST-00312,Zainab Brown,Bronze,35-44,London,Email / Referral,25-05-2024,Yes
+CUST-00313,Olivia Okafor,Guest / Non-Member,25-34,Manchester,Paid Search,29-10-2023,Yes
+CUST-00314,Thomas Martin,Bronze,25-34,Birmingham,In-Store POS,27-10-2024,No
+CUST-00315,Grace Robinson,Guest / Non-Member,25-34,Birmingham,In-Store POS,18-07-2024,Yes
+CUST-00316,Amelia Jackson,Bronze,18-24,London,Instagram / TikTok Ads,27-04-2024,No
+CUST-00317,Ava Taylor,Bronze,25-34,Bristol,In-Store POS,12-11-2022,No
+CUST-00318,Amelia Jackson,Silver,25-34,London,Email / Referral,01-08-2023,Yes
+CUST-00319,Ava Johnson,Silver,35-44,Manchester,In-Store POS,10-04-2026,Yes
+CUST-00320,Tariq Smith,Guest / Non-Member,25-34,London,Organic Search,23-01-2024,No
+CUST-00321,Daniel Thompson,Silver,18-24,London,Organic Search,20-01-2025,No
+CUST-00322,Charlotte Robinson,Silver,35-44,London,In-Store POS,25-06-2025,Yes
+CUST-00323,Sophia Cooper,Bronze,25-34,London,Email / Referral,09-04-2025,No
+CUST-00324,Sophia Lewis,Bronze,25-34,Liverpool,Instagram / TikTok Ads,27-02-2024,No
+CUST-00325,Zainab Adeyemi,Bronze,18-24,London,In-Store POS,20-08-2022,No
+CUST-00326,Liam Harris,Gold VIP,45-54,London,Email / Referral,23-09-2025,No
+CUST-00327,Chloe Khan,Silver,25-34,Leeds,Email / Referral,04-01-2022,Yes
+CUST-00328,Lucas Clarke,Bronze,25-34,London,Organic Search,27-09-2022,Yes
+CUST-00329,Freya Watson,Gold VIP,55+,Birmingham,Organic Search,27-07-2022,Yes
+CUST-00330,Amelia Patel,Silver,35-44,Liverpool,In-Store POS,27-02-2022,Yes
+CUST-00331,Maya Harris,Guest / Non-Member,35-44,Cambridge,Instagram / TikTok Ads,23-01-2022,Yes
+CUST-00332,Lucas Wright,Guest / Non-Member,25-34,Bristol,Organic Search,19-07-2023,Yes
+CUST-00333,Thomas King,Bronze,18-24,Manchester,Email / Referral,25-11-2023,No
+CUST-00334,Oscar Green,Guest / Non-Member,18-24,Brighton,Instagram / TikTok Ads,02-04-2026,Yes
+CUST-00335,Charlotte Jackson,Bronze,55+,London,Instagram / TikTok Ads,02-08-2023,Yes
+CUST-00336,Harry Williams,Bronze,55+,London,Instagram / TikTok Ads,11-04-2024,Yes
+CUST-00337,Mia Jones,Guest / Non-Member,45-54,Birmingham,Paid Search,26-12-2023,No
+CUST-00338,Sophia Hughes,Bronze,35-44,Manchester,Instagram / TikTok Ads,23-09-2024,No
+CUST-00339,Jack Walker,Guest / Non-Member,25-34,Birmingham,Organic Search,11-05-2023,No
+CUST-00340,Amara Roberts,Bronze,45-54,Bristol,Email / Referral,24-02-2022,Yes
+CUST-00341,Olivia Clarke,Bronze,45-54,London,In-Store POS,03-05-2026,Yes
+CUST-00342,Charlotte Martin,Silver,18-24,Liverpool,Instagram / TikTok Ads,22-11-2025,Yes
+CUST-00343,Grace Clarke,Bronze,35-44,London,Instagram / TikTok Ads,06-08-2022,Yes
+CUST-00344,Tariq Khan,Silver,18-24,Glasgow,Email / Referral,10-12-2025,Yes
+CUST-00345,Hannah Thompson,Guest / Non-Member,18-24,London,Instagram / TikTok Ads,14-04-2026,Yes
+CUST-00346,Thomas Singh,Silver,55+,Edinburgh,In-Store POS,02-09-2023,Yes
+CUST-00347,Oliver Lewis,Bronze,35-44,Birmingham,Organic Search,17-07-2022,No
+CUST-00348,Mia Khan,Bronze,25-34,Cambridge,Instagram / TikTok Ads,25-03-2022,Yes
+CUST-00349,Mia Jackson,Guest / Non-Member,25-34,Birmingham,In-Store POS,23-06-2022,Yes
+CUST-00350,Ava Okafor,Silver,25-34,Brighton,In-Store POS,20-05-2026,Yes
+CUST-00351,Jack Morgan,Gold VIP,45-54,Brighton,In-Store POS,12-08-2024,Yes
+CUST-00352,Amelia Singh,Guest / Non-Member,18-24,Leeds,Instagram / TikTok Ads,13-05-2023,Yes
+CUST-00353,Lucas Smith,Silver,25-34,London,Paid Search,24-12-2022,Yes
+CUST-00354,Tariq Williams,Bronze,45-54,London,Instagram / TikTok Ads,03-07-2022,Yes
+CUST-00355,Samuel Brown,Silver,45-54,Leeds,Organic Search,29-03-2024,Yes
+CUST-00356,Noah Adeyemi,Gold VIP,35-44,London,Email / Referral,21-06-2024,Yes
+CUST-00357,George Lee,Bronze,35-44,Edinburgh,Instagram / TikTok Ads,08-01-2024,No
+CUST-00358,Lucas Walker,Guest / Non-Member,25-34,London,Organic Search,19-12-2022,Yes
+CUST-00359,Hannah Cooper,Guest / Non-Member,18-24,London,Instagram / TikTok Ads,15-08-2022,Yes
+CUST-00360,Kwame Lee,Gold VIP,25-34,Edinburgh,In-Store POS,27-05-2025,Yes
+CUST-00361,George Taylor,Bronze,55+,London,In-Store POS,21-04-2024,Yes
+CUST-00362,Amelia Jones,Bronze,45-54,Birmingham,Email / Referral,16-06-2022,Yes
+CUST-00363,Jack Watson,Gold VIP,35-44,Glasgow,Email / Referral,16-08-2026,Yes
+CUST-00364,Samuel Jackson,Bronze,45-54,London,Organic Search,05-11-2024,No
+CUST-00365,Hannah Hughes,Bronze,45-54,London,Instagram / TikTok Ads,30-12-2023,No
+CUST-00366,Isla Hughes,Guest / Non-Member,18-24,Leeds,Instagram / TikTok Ads,13-04-2025,No
+CUST-00367,Oscar Evans,Bronze,35-44,London,Instagram / TikTok Ads,11-09-2024,Yes
+CUST-00368,Leo Brown,Guest / Non-Member,35-44,,Instagram / TikTok Ads,06-06-2024,No
+CUST-00369,Lucas Okafor,Guest / Non-Member,45-54,Edinburgh,Instagram / TikTok Ads,02-07-2026,Yes
+CUST-00370,Zainab Green,Silver,25-34,London,Instagram / TikTok Ads,14-12-2023,No
+CUST-00371,George Patel,Bronze,25-34,Cambridge,Instagram / TikTok Ads,01-04-2022,No
+CUST-00372,Amara Thompson,Bronze,25-34,Bristol,In-Store POS,01-06-2024,Yes
+CUST-00373,Kwame Lewis,Guest / Non-Member,25-34,London,Organic Search,06-04-2022,Yes
+CUST-00374,Tunde Khan,Bronze,25-34,London,Instagram / TikTok Ads,13-05-2024,Yes
+CUST-00375,Isla Robinson,Guest / Non-Member,25-34,Manchester,Organic Search,02-08-2023,Yes
+CUST-00376,Mia Watson,Bronze,35-44,Birmingham,Email / Referral,27-03-2023,Yes
+CUST-00377,Samuel Brown,Bronze,25-34,London,Organic Search,04-10-2024,Yes
+CUST-00378,Ava Walker,Guest / Non-Member,45-54,Liverpool,Instagram / TikTok Ads,31-03-2026,No
+CUST-00379,Thomas Lewis,Bronze,18-24,Edinburgh,Organic Search,03-09-2022,No
+CUST-00380,Grace Evans,Gold VIP,55+,London,Organic Search,02-09-2023,No
+CUST-00381,Ava Singh,Bronze,35-44,London,In-Store POS,12-04-2022,Yes
+CUST-00382,Samuel Singh,Guest / Non-Member,25-34,London,Organic Search,30-05-2023,Yes
+CUST-00383,Jack Singh,Guest / Non-Member,18-24,Leeds,In-Store POS,16-01-2023,Yes
+CUST-00384,Olivia King,Bronze,35-44,Oxford,Instagram / TikTok Ads,29-09-2022,No
+CUST-00385,Charlotte Clarke,Bronze,25-34,Bristol,Organic Search,13-03-2024,No
+CUST-00386,Tariq Roberts,Bronze,45-54,Edinburgh,Instagram / TikTok Ads,07-03-2024,Yes
+CUST-00387,Hannah Taylor,Silver,18-24,Oxford,Paid Search,17-10-2023,No
+CUST-00388,Ava Green,Silver,25-34,Glasgow,Organic Search,25-05-2023,No
+CUST-00389,Alexander Lewis,Silver,45-54,Bristol,Instagram / TikTok Ads,24-02-2025,Yes
+CUST-00390,Tariq Wright,Guest / Non-Member,25-34,Birmingham,Organic Search,17-04-2024,Yes
+CUST-00391,Alexander Williams,Bronze,18-24,London,In-Store POS,30-03-2023,Yes
+CUST-00392,Liam Jones,Silver,35-44,Birmingham,Organic Search,01-12-2022,No
+CUST-00393,Samuel Adeyemi,Bronze,35-44,Birmingham,Instagram / TikTok Ads,16-09-2022,No
+CUST-00394,Kwame Cooper,Guest / Non-Member,25-34,Oxford,Email / Referral,20-03-2025,No
+CUST-00395,Leo Taylor,Silver,45-54,Glasgow,Instagram / TikTok Ads,05-06-2025,Yes
+CUST-00396,Mia Jackson,Gold VIP,25-34,Manchester,Email / Referral,14-04-2022,Yes
+CUST-00397,Samuel Okafor,Guest / Non-Member,25-34,Birmingham,Instagram / TikTok Ads,18-05-2022,No
+CUST-00398,Kwame Smith,Guest / Non-Member,25-34,Glasgow,Instagram / TikTok Ads,27-05-2025,Yes
+CUST-00399,Chloe Wright,Silver,18-24,London,Instagram / TikTok Ads,01-05-2024,Yes
+CUST-00400,Charlotte King,Guest / Non-Member,35-44,Edinburgh,Paid Search,04-02-2024,No
+CUST-00401,Amelia Green,Bronze,25-34,London,Organic Search,03-03-2026,Yes
+CUST-00402,Amara Roberts,Bronze,18-24,Manchester,Instagram / TikTok Ads,29-09-2024,No
+CUST-00403,Maya Green,Bronze,25-34,Liverpool,Instagram / TikTok Ads,25-12-2023,Yes
+CUST-00404,Maya Wilson,Bronze,18-24,Manchester,Instagram / TikTok Ads,04-04-2026,Yes
+CUST-00405,Olivia Taylor,Guest / Non-Member,45-54,London,Instagram / TikTok Ads,23-04-2024,Yes
+CUST-00406,Liam Martin,Gold VIP,45-54,Cambridge,Instagram / TikTok Ads,29-10-2022,Yes
+CUST-00407,Hannah King,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,17-01-2022,No
+CUST-00408,Maya Khan,Guest / Non-Member,45-54,Edinburgh,Instagram / TikTok Ads,07-09-2026,Yes
+CUST-00409,Zainab Roberts,Guest / Non-Member,18-24,Edinburgh,Email / Referral,04-08-2022,No
+CUST-00410,George Hughes,Silver,25-34,London,Instagram / TikTok Ads,06-12-2022,Yes
+CUST-00411,Noah King,Silver,18-24,Bristol,Organic Search,05-02-2026,Yes
+CUST-00412,Maya Martin,Bronze,45-54,Edinburgh,Instagram / TikTok Ads,03-04-2023,Yes
+CUST-00413,Kwame White,Bronze,18-24,Glasgow,Organic Search,21-03-2024,No
+CUST-00414,Amara Green,Bronze,45-54,London,In-Store POS,30-05-2026,Yes
+CUST-00415,Isla Walker,Bronze,35-44,Oxford,In-Store POS,23-03-2026,Yes
+CUST-00416,Lucas Evans,Bronze,25-34,Glasgow,Instagram / TikTok Ads,25-11-2023,Yes
+CUST-00417,Charlotte Wilson,Bronze,18-24,Bristol,Email / Referral,23-10-2023,No
+CUST-00418,Isla Khan,Bronze,25-34,Oxford,Paid Search,10-12-2022,Yes
+CUST-00419,Samuel Lee,Bronze,35-44,London,Instagram / TikTok Ads,13-10-2025,Yes
+CUST-00420,Alexander Clarke,Gold VIP,18-24,London,Email / Referral,11-06-2022,Yes
+CUST-00421,Leo Evans,Bronze,18-24,Cambridge,In-Store POS,19-10-2022,No
+CUST-00422,Noah Okafor,Silver,35-44,Manchester,Organic Search,27-05-2025,Yes
+CUST-00423,Samuel Okafor,Guest / Non-Member,25-34,Manchester,In-Store POS,25-01-2024,Yes
+CUST-00424,Hannah Evans,Silver,18-24,London,Email / Referral,21-04-2026,Yes
+CUST-00425,Ava Wilson,Guest / Non-Member,18-24,London,In-Store POS,05-07-2025,Yes
+CUST-00426,Harry Martin,Silver,25-34,London,Paid Search,22-06-2026,Yes
+CUST-00427,Oliver Okafor,Gold VIP,45-54,London,Instagram / TikTok Ads,24-09-2026,No
+CUST-00428,Charlotte Brown,Silver,25-34,Cambridge,In-Store POS,04-01-2025,Yes
+CUST-00429,Noah Green,Bronze,25-34,Birmingham,Email / Referral,12-09-2025,Yes
+CUST-00430,Kwame Evans,Bronze,25-34,Glasgow,Email / Referral,11-01-2025,Yes
+CUST-00431,Olivia Smith,Silver,25-34,Bristol,Instagram / TikTok Ads,02-06-2023,No
+CUST-00432,Mia Wilson,Guest / Non-Member,25-34,Glasgow,Organic Search,10-11-2024,Yes
+CUST-00433,Zainab Wilson,Bronze,25-34,London,Organic Search,06-07-2023,No
+CUST-00434,Zainab Okafor,Silver,25-34,London,Paid Search,19-01-2023,No
+CUST-00435,Noah Adeyemi,Guest / Non-Member,55+,Cambridge,In-Store POS,09-09-2025,Yes
+CUST-00436,Freya Thompson,Guest / Non-Member,18-24,Brighton,In-Store POS,29-01-2022,No
+CUST-00437,Samuel Davies,Bronze,35-44,London,Paid Search,29-09-2023,Yes
+CUST-00438,Sophia Evans,Gold VIP,18-24,Liverpool,Paid Search,14-01-2024,No
+CUST-00439,Chloe Harris,Guest / Non-Member,35-44,London,Instagram / TikTok Ads,23-07-2022,Yes
+CUST-00440,Chloe Davies,Bronze,18-24,Edinburgh,Email / Referral,08-06-2024,Yes
+CUST-00441,Oscar Jones,Silver,35-44,Liverpool,Organic Search,11-12-2022,Yes
+CUST-00442,Amelia Khan,Gold VIP,25-34,London,Email / Referral,15-02-2025,Yes
+CUST-00443,Thomas Robinson,Guest / Non-Member,45-54,Leeds,Email / Referral,17-12-2025,Yes
+CUST-00444,Oliver Taylor,Bronze,18-24,Liverpool,Instagram / TikTok Ads,24-03-2022,No
+CUST-00445,Jack Singh,Bronze,35-44,Leeds,Organic Search,21-04-2022,Yes
+CUST-00446,Zainab Clarke,Silver,25-34,London,Email / Referral,02-06-2025,Yes
+CUST-00447,Jack Adeyemi,Bronze,45-54,Edinburgh,Email / Referral,07-11-2025,No
+CUST-00448,Amelia King,Bronze,25-34,Bristol,Organic Search,18-11-2023,Yes
+CUST-00449,Charlotte Patel,Guest / Non-Member,25-34,Birmingham,In-Store POS,28-04-2026,Yes
+CUST-00450,Olivia Lewis,Bronze,45-54,London,Paid Search,18-12-2025,Yes
+CUST-00451,Charlotte Jones,Gold VIP,25-34,Manchester,Organic Search,09-07-2026,No
+CUST-00452,Kwame Lee,Bronze,25-34,London,Email / Referral,25-01-2023,No
+CUST-00453,Harry Harris,Silver,25-34,Manchester,In-Store POS,28-08-2025,No
+CUST-00454,Oliver Williams,Gold VIP,25-34,Leeds,Organic Search,01-06-2025,Yes
+CUST-00455,George Wilson,Silver,35-44,Brighton,In-Store POS,22-10-2024,Yes
+CUST-00456,Oscar Green,Gold VIP,18-24,Manchester,Paid Search,20-01-2023,No
+CUST-00457,Freya Walker,Bronze,45-54,London,In-Store POS,12-03-2022,No
+CUST-00458,Grace Hughes,Guest / Non-Member,25-34,London,Email / Referral,13-11-2022,No
+CUST-00459,Jack Wright,Silver,45-54,Liverpool,Email / Referral,04-10-2026,Yes
+CUST-00460,Amara Roberts,Bronze,18-24,Birmingham,Email / Referral,18-04-2023,No
+CUST-00461,Kwame Wright,Silver,25-34,London,Paid Search,18-04-2023,No
+CUST-00462,Charlotte Singh,Bronze,45-54,London,Organic Search,29-01-2022,Yes
+CUST-00463,Amelia Lee,Silver,45-54,Birmingham,Organic Search,24-05-2024,Yes
+CUST-00464,Samuel Watson,Bronze,55+,Birmingham,Instagram / TikTok Ads,15-11-2025,Yes
+CUST-00465,Oliver Singh,Silver,25-34,London,Email / Referral,23-12-2023,Yes
+CUST-00466,Noah Wright,Bronze,55+,Bristol,In-Store POS,23-06-2025,Yes
+CUST-00467,Kwame Thompson,Bronze,45-54,Liverpool,In-Store POS,31-03-2026,Yes
+CUST-00468,Noah Clarke,Guest / Non-Member,55+,London,Instagram / TikTok Ads,05-08-2025,Yes
+CUST-00469,Lucas Harris,Guest / Non-Member,35-44,Birmingham,Instagram / TikTok Ads,04-04-2024,No
+CUST-00470,Sophia Taylor,Silver,35-44,London,Organic Search,28-04-2026,No
+CUST-00471,Oliver Davies,Bronze,35-44,Birmingham,Instagram / TikTok Ads,17-07-2023,Yes
+CUST-00472,Isla Harris,Guest / Non-Member,25-34,London,Email / Referral,30-04-2024,Yes
+CUST-00473,Amara Cooper,Bronze,25-34,Bristol,Instagram / TikTok Ads,23-10-2024,Yes
+CUST-00474,Jack Morgan,Bronze,18-24,Manchester,In-Store POS,12-05-2026,Yes
+CUST-00475,Leo Taylor,Gold VIP,18-24,Cambridge,Email / Referral,07-12-2023,Yes
+CUST-00476,Tunde Martin,Silver,55+,London,Paid Search,16-05-2022,Yes
+CUST-00477,Mia Evans,Silver,18-24,Manchester,In-Store POS,23-12-2025,No
+CUST-00478,Harry Watson,Gold VIP,25-34,Bristol,Paid Search,15-01-2025,Yes
+CUST-00479,Alexander Lewis,Guest / Non-Member,25-34,Edinburgh,Organic Search,22-06-2026,Yes
+CUST-00480,Sophia Walker,Silver,25-34,Liverpool,Instagram / TikTok Ads,04-05-2022,Yes
+CUST-00481,Tariq Martin,Bronze,25-34,Leeds,Organic Search,21-10-2025,No
+CUST-00482,Amelia Robinson,Guest / Non-Member,25-34,,In-Store POS,25-09-2025,Yes
+CUST-00483,Sophia Robinson,Bronze,18-24,London,In-Store POS,24-05-2023,No
+CUST-00484,Alexander Davies,Silver,18-24,Liverpool,Instagram / TikTok Ads,07-03-2026,Yes
+CUST-00485,Samuel Davies,Silver,25-34,Brighton,In-Store POS,01-07-2023,No
+CUST-00486,Leo Taylor,Silver,18-24,Birmingham,Organic Search,30-11-2023,No
+CUST-00487,Oliver Adeyemi,Guest / Non-Member,45-54,Bristol,Email / Referral,07-10-2025,No
+CUST-00488,Samuel Hughes,Silver,25-34,Birmingham,Organic Search,20-02-2024,No
+CUST-00489,Olivia Walker,Guest / Non-Member,45-54,Bristol,Organic Search,27-11-2022,No
+CUST-00490,Samuel Adeyemi,Silver,25-34,Birmingham,Organic Search,21-02-2022,No
+CUST-00491,Mia Jackson,Silver,25-34,London,Instagram / TikTok Ads,31-07-2025,Yes
+CUST-00492,Harry Green,Bronze,25-34,Birmingham,In-Store POS,11-06-2023,Yes
+CUST-00493,Lucas Jones,Bronze,25-34,London,Organic Search,25-01-2026,No
+CUST-00494,Ava Taylor,Bronze,35-44,London,Paid Search,02-12-2024,No
+CUST-00495,Harry Smith,Silver,45-54,London,Organic Search,01-12-2022,No
+CUST-00496,Zainab Evans,Bronze,25-34,Glasgow,Organic Search,29-09-2024,Yes
+CUST-00497,Freya Adeyemi,Bronze,35-44,Birmingham,Paid Search,22-04-2022,Yes
+CUST-00498,George Evans,Bronze,18-24,Birmingham,Instagram / TikTok Ads,10-12-2024,Yes
+CUST-00499,Grace King,Bronze,25-34,Leeds,Organic Search,15-05-2022,Yes
+CUST-00500,Hannah Wilson,Silver,25-34,Bristol,Organic Search,02-09-2024,Yes
+CUST-00501,Zainab Clarke,Silver,25-34,Liverpool,In-Store POS,23-12-2025,Yes
+CUST-00502,Sophia Jackson,Silver,35-44,London,Paid Search,17-12-2025,No
+CUST-00503,Thomas Singh,Gold VIP,55+,Glasgow,Paid Search,20-11-2024,Yes
+CUST-00504,Sophia Johnson,Silver,45-54,Leeds,Organic Search,30-11-2022,No
+CUST-00505,Tariq Brown,Guest / Non-Member,18-24,Liverpool,Organic Search,10-09-2024,No
+CUST-00506,Hannah Evans,Bronze,25-34,Liverpool,Organic Search,25-12-2025,Yes
+CUST-00507,Freya Harris,Guest / Non-Member,25-34,Manchester,Organic Search,26-10-2022,No
+CUST-00508,Grace Hughes,Gold VIP,18-24,London,Organic Search,14-01-2023,Yes
+CUST-00509,Samuel Jones,Guest / Non-Member,35-44,Manchester,Organic Search,03-06-2024,Yes
+CUST-00510,Oscar King,Bronze,25-34,Bristol,Email / Referral,02-03-2023,No
+CUST-00511,Oscar Green,Gold VIP,18-24,,Paid Search,24-03-2025,Yes
+CUST-00512,Kwame Wilson,Bronze,18-24,Oxford,Paid Search,14-02-2022,Yes
+CUST-00513,Amara Khan,Guest / Non-Member,18-24,London,Paid Search,11-03-2023,No
+CUST-00514,Lucas Taylor,Bronze,18-24,Leeds,In-Store POS,25-03-2025,Yes
+CUST-00515,Charlotte Walker,Bronze,25-34,Brighton,Instagram / TikTok Ads,07-09-2026,Yes
+CUST-00516,Thomas Thompson,Bronze,35-44,Birmingham,Email / Referral,22-06-2025,Yes
+CUST-00517,Tariq Hughes,Silver,45-54,Birmingham,Paid Search,06-07-2022,Yes
+CUST-00518,Kwame Robinson,Bronze,45-54,Brighton,Instagram / TikTok Ads,19-05-2024,No
+CUST-00519,George Jones,Bronze,18-24,London,Instagram / TikTok Ads,24-09-2025,Yes
+CUST-00520,Leo Robinson,Silver,35-44,Oxford,In-Store POS,06-09-2023,Yes
+CUST-00521,Tariq Walker,Bronze,18-24,London,Instagram / TikTok Ads,02-12-2024,No
+CUST-00522,Isla Green,Silver,25-34,Birmingham,Organic Search,28-11-2023,Yes
+CUST-00523,Maya Wright,Gold VIP,35-44,Liverpool,Organic Search,23-12-2025,Yes
+CUST-00524,George Lewis,Silver,18-24,Edinburgh,Instagram / TikTok Ads,03-06-2026,Yes
+CUST-00525,Sophia Hughes,Bronze,18-24,Edinburgh,Paid Search,07-12-2025,Yes
+CUST-00526,Thomas Wilson,Guest / Non-Member,35-44,London,Instagram / TikTok Ads,08-03-2022,Yes
+CUST-00527,Thomas Roberts,Gold VIP,25-34,London,Organic Search,25-11-2023,No
+CUST-00528,Hannah Patel,Silver,25-34,Manchester,Organic Search,07-08-2024,Yes
+CUST-00529,Olivia Green,Bronze,45-54,Edinburgh,Instagram / TikTok Ads,22-06-2025,No
+CUST-00530,Daniel Brown,Gold VIP,18-24,London,Organic Search,21-05-2025,Yes
+CUST-00531,Oliver King,Guest / Non-Member,55+,Manchester,In-Store POS,09-05-2022,Yes
+CUST-00532,Lucas Khan,Silver,18-24,London,Instagram / TikTok Ads,21-05-2023,Yes
+CUST-00533,Freya Watson,Bronze,25-34,London,Paid Search,21-06-2024,Yes
+CUST-00534,Lucas Jackson,Silver,18-24,Bristol,Organic Search,27-02-2022,Yes
+CUST-00535,Amelia Taylor,Bronze,25-34,London,Instagram / TikTok Ads,31-12-2024,No
+CUST-00536,Leo Taylor,Guest / Non-Member,45-54,London,Organic Search,19-11-2024,Yes
+CUST-00537,Jack Jackson,Silver,25-34,Oxford,Paid Search,04-08-2026,Yes
+CUST-00538,Kwame Robinson,Silver,35-44,London,Organic Search,08-11-2024,Yes
+CUST-00539,Alexander Thompson,Guest / Non-Member,45-54,Birmingham,Email / Referral,20-05-2023,No
+CUST-00540,Thomas Jackson,Gold VIP,45-54,Cambridge,Instagram / TikTok Ads,14-06-2022,Yes
+CUST-00541,Isla Hughes,Silver,45-54,Birmingham,In-Store POS,27-01-2025,No
+CUST-00542,Daniel Evans,Bronze,35-44,,Email / Referral,22-07-2023,Yes
+CUST-00543,George Green,Bronze,18-24,Liverpool,Paid Search,11-10-2023,No
+CUST-00544,Olivia Jackson,Guest / Non-Member,45-54,London,Paid Search,26-06-2023,Yes
+CUST-00545,Amara Okafor,Bronze,25-34,Edinburgh,Instagram / TikTok Ads,11-08-2024,Yes
+CUST-00546,Alexander Evans,Silver,25-34,London,Email / Referral,08-09-2023,Yes
+CUST-00547,Leo Singh,Guest / Non-Member,45-54,Birmingham,Instagram / TikTok Ads,15-05-2022,Yes
+CUST-00548,Thomas Taylor,Guest / Non-Member,35-44,Birmingham,Instagram / TikTok Ads,10-05-2022,Yes
+CUST-00549,Hannah Hughes,Gold VIP,18-24,London,Email / Referral,03-02-2024,No
+CUST-00550,George Walker,Bronze,45-54,Manchester,Instagram / TikTok Ads,20-05-2025,Yes
+CUST-00551,Olivia Jones,Guest / Non-Member,25-34,London,In-Store POS,21-02-2025,Yes
+CUST-00552,Noah Wilson,Gold VIP,25-34,Brighton,Organic Search,11-09-2023,Yes
+CUST-00553,Thomas Cooper,Silver,55+,London,Paid Search,03-09-2025,Yes
+CUST-00554,Zainab Harris,Silver,25-34,London,Instagram / TikTok Ads,18-07-2026,Yes
+CUST-00555,Leo Harris,Gold VIP,25-34,Bristol,Instagram / TikTok Ads,07-08-2022,No
+CUST-00556,Alexander White,Bronze,18-24,Birmingham,In-Store POS,24-11-2025,Yes
+CUST-00557,Thomas Clarke,Silver,55+,Leeds,Organic Search,02-02-2024,Yes
+CUST-00558,Tunde Singh,Guest / Non-Member,45-54,London,Organic Search,02-09-2022,Yes
+CUST-00559,Tariq Wright,Gold VIP,25-34,London,Email / Referral,02-10-2025,No
+CUST-00560,Liam Lewis,Guest / Non-Member,45-54,Manchester,In-Store POS,06-07-2026,Yes
+CUST-00561,Noah Morgan,Silver,25-34,London,Email / Referral,11-05-2022,Yes
+CUST-00562,Harry Walker,Gold VIP,25-34,Manchester,Instagram / TikTok Ads,24-02-2022,Yes
+CUST-00563,Grace Jackson,Bronze,18-24,Birmingham,Email / Referral,14-04-2025,Yes
+CUST-00564,Thomas Brown,Bronze,18-24,London,Instagram / TikTok Ads,09-09-2023,Yes
+CUST-00565,Noah Singh,Bronze,18-24,Birmingham,Instagram / TikTok Ads,09-07-2022,Yes
+CUST-00566,Mia King,Guest / Non-Member,18-24,Glasgow,Organic Search,12-01-2025,Yes
+CUST-00567,Thomas Patel,Silver,45-54,Birmingham,Organic Search,28-01-2022,Yes
+CUST-00568,Maya Hughes,Guest / Non-Member,35-44,Manchester,Instagram / TikTok Ads,19-05-2025,No
+CUST-00569,Daniel Adeyemi,Bronze,25-34,London,In-Store POS,11-02-2022,Yes
+CUST-00570,Lucas Morgan,Guest / Non-Member,35-44,,Email / Referral,07-12-2022,Yes
+CUST-00571,Olivia Smith,Bronze,18-24,Oxford,Email / Referral,16-09-2022,Yes
+CUST-00572,Oliver Jackson,Gold VIP,25-34,London,Email / Referral,23-12-2023,Yes
+CUST-00573,Sophia Williams,Silver,35-44,Manchester,Organic Search,22-06-2023,Yes
+CUST-00574,Grace Smith,Silver,35-44,London,In-Store POS,03-01-2024,Yes
+CUST-00575,Sophia Walker,Bronze,55+,London,Instagram / TikTok Ads,08-07-2026,Yes
+CUST-00576,Amara Morgan,Guest / Non-Member,45-54,London,In-Store POS,28-03-2022,Yes
+CUST-00577,Tariq Cooper,Guest / Non-Member,35-44,Bristol,Email / Referral,20-10-2024,Yes
+CUST-00578,Amara White,Silver,35-44,London,Instagram / TikTok Ads,28-01-2022,Yes
+CUST-00579,Amara Morgan,Guest / Non-Member,18-24,London,Email / Referral,22-09-2024,Yes
+CUST-00580,Olivia Brown,Silver,25-34,Edinburgh,Organic Search,27-06-2023,Yes
+CUST-00581,Sophia Clarke,Bronze,45-54,London,Instagram / TikTok Ads,24-11-2023,Yes
+CUST-00582,Daniel Hughes,Guest / Non-Member,18-24,London,In-Store POS,11-06-2022,Yes
+CUST-00583,Oscar Patel,Guest / Non-Member,25-34,Liverpool,Instagram / TikTok Ads,20-01-2026,No
+CUST-00584,Noah Lewis,Silver,25-34,Liverpool,Organic Search,19-01-2023,Yes
+CUST-00585,Alexander Patel,Guest / Non-Member,25-34,Liverpool,Email / Referral,26-08-2022,Yes
+CUST-00586,Thomas Watson,Guest / Non-Member,18-24,London,Paid Search,08-08-2024,Yes
+CUST-00587,Tariq Taylor,Gold VIP,18-24,Brighton,Email / Referral,18-09-2023,Yes
+CUST-00588,George Watson,Bronze,18-24,Manchester,In-Store POS,22-04-2026,Yes
+CUST-00589,Amara Adeyemi,Bronze,45-54,London,Instagram / TikTok Ads,09-07-2022,Yes
+CUST-00590,Freya Hughes,Guest / Non-Member,25-34,Liverpool,Instagram / TikTok Ads,21-09-2022,No
+CUST-00591,Harry Walker,Guest / Non-Member,55+,Oxford,Email / Referral,04-03-2025,Yes
+CUST-00592,Jack Harris,Bronze,25-34,London,Organic Search,21-11-2023,Yes
+CUST-00593,Olivia Okafor,Silver,25-34,London,Organic Search,26-03-2022,Yes
+CUST-00594,Lucas Hughes,Silver,25-34,London,In-Store POS,13-01-2023,Yes
+CUST-00595,Ava Khan,Bronze,25-34,Brighton,In-Store POS,27-05-2026,Yes
+CUST-00596,Hannah Patel,Silver,25-34,Manchester,In-Store POS,23-01-2023,Yes
+CUST-00597,Alexander Williams,Guest / Non-Member,25-34,Oxford,Instagram / TikTok Ads,06-10-2023,Yes
+CUST-00598,Sophia Taylor,Bronze,25-34,Liverpool,Instagram / TikTok Ads,02-06-2024,Yes
+CUST-00599,Noah Davies,Bronze,35-44,Manchester,In-Store POS,17-04-2026,Yes
+CUST-00600,Tunde Lewis,Guest / Non-Member,35-44,Edinburgh,Instagram / TikTok Ads,15-10-2022,No
+CUST-00601,Charlotte Wilson,Guest / Non-Member,18-24,Birmingham,Organic Search,09-01-2026,Yes
+CUST-00602,Leo Harris,Guest / Non-Member,18-24,Birmingham,Paid Search,05-06-2024,Yes
+CUST-00603,Isla Brown,Bronze,55+,Manchester,Email / Referral,15-07-2022,Yes
+CUST-00604,Maya Jones,Guest / Non-Member,35-44,Birmingham,Organic Search,09-06-2025,Yes
+CUST-00605,Tunde King,Bronze,18-24,Leeds,Instagram / TikTok Ads,07-08-2025,Yes
+CUST-00606,Noah Davies,Gold VIP,35-44,Leeds,In-Store POS,24-10-2025,Yes
+CUST-00607,Noah Walker,Gold VIP,18-24,Edinburgh,Organic Search,16-12-2023,Yes
+CUST-00608,Ava Khan,Silver,35-44,London,Instagram / TikTok Ads,06-10-2025,Yes
+CUST-00609,Thomas Martin,Guest / Non-Member,45-54,London,Instagram / TikTok Ads,28-11-2025,Yes
+CUST-00610,Olivia Lee,Bronze,35-44,Manchester,Organic Search,21-07-2024,No
+CUST-00611,Kwame Davies,Silver,25-34,London,In-Store POS,19-06-2022,Yes
+CUST-00612,Maya Lewis,Bronze,35-44,London,Organic Search,15-09-2022,Yes
+CUST-00613,Ava Roberts,Silver,45-54,Cambridge,Instagram / TikTok Ads,17-02-2025,Yes
+CUST-00614,Amelia Roberts,Bronze,35-44,Leeds,In-Store POS,06-06-2024,Yes
+CUST-00615,Jack Robinson,Silver,55+,London,In-Store POS,28-09-2023,Yes
+CUST-00616,Harry Smith,Bronze,25-34,London,In-Store POS,17-01-2023,Yes
+CUST-00617,Hannah Robinson,Silver,25-34,Bristol,Organic Search,03-08-2026,Yes
+CUST-00618,Jack Smith,Bronze,18-24,Edinburgh,Organic Search,18-02-2024,Yes
+CUST-00619,Ava Jackson,Guest / Non-Member,45-54,Birmingham,Instagram / TikTok Ads,26-03-2024,Yes
+CUST-00620,Amara Okafor,Silver,35-44,Brighton,Organic Search,17-11-2025,Yes
+CUST-00621,Jack Watson,Guest / Non-Member,25-34,Manchester,Instagram / TikTok Ads,10-10-2025,Yes
+CUST-00622,Olivia Singh,Guest / Non-Member,18-24,Birmingham,Instagram / TikTok Ads,05-09-2026,No
+CUST-00623,Harry Robinson,Gold VIP,35-44,Birmingham,Instagram / TikTok Ads,26-09-2022,No
+CUST-00624,Oscar Taylor,Silver,35-44,Liverpool,Organic Search,31-01-2022,Yes
+CUST-00625,Zainab Patel,Bronze,35-44,London,Email / Referral,11-05-2024,Yes
+CUST-00626,Oscar Roberts,Guest / Non-Member,25-34,Cambridge,Organic Search,10-08-2026,No
+CUST-00627,Liam Lee,Bronze,35-44,London,Organic Search,24-05-2024,Yes
+CUST-00628,Noah Patel,Silver,25-34,London,Organic Search,04-07-2024,No
+CUST-00629,Amara Jackson,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,24-06-2024,Yes
+CUST-00630,Hannah Thompson,Bronze,45-54,London,Paid Search,26-07-2025,Yes
+CUST-00631,Maya Jones,Guest / Non-Member,55+,Cambridge,Organic Search,28-09-2024,No
+CUST-00632,Sophia Williams,Silver,18-24,Birmingham,Email / Referral,08-12-2023,Yes
+CUST-00633,Charlotte Hughes,Guest / Non-Member,25-34,Manchester,In-Store POS,12-05-2023,Yes
+CUST-00634,Noah Evans,Bronze,25-34,Birmingham,In-Store POS,24-04-2026,No
+CUST-00635,Zainab Morgan,Silver,25-34,Manchester,Organic Search,07-07-2022,Yes
+CUST-00636,Amelia Hughes,Bronze,55+,Brighton,Email / Referral,13-10-2026,No
+CUST-00637,Kwame Wilson,Gold VIP,35-44,London,Paid Search,13-08-2023,No
+CUST-00638,Alexander Martin,Bronze,45-54,London,Instagram / TikTok Ads,01-05-2024,Yes
+CUST-00639,Isla Lee,Guest / Non-Member,18-24,Edinburgh,Paid Search,18-01-2025,Yes
+CUST-00640,Ava Evans,Bronze,35-44,Birmingham,In-Store POS,25-09-2022,Yes
+CUST-00641,Thomas Wright,Guest / Non-Member,25-34,Brighton,Organic Search,13-12-2023,Yes
+CUST-00642,Mia Harris,Guest / Non-Member,25-34,,Instagram / TikTok Ads,05-12-2023,Yes
+CUST-00643,Liam Wilson,Bronze,18-24,Leeds,Instagram / TikTok Ads,23-02-2022,No
+CUST-00644,Liam Taylor,Bronze,25-34,London,Instagram / TikTok Ads,20-10-2024,Yes
+CUST-00645,Harry Robinson,Gold VIP,25-34,Birmingham,In-Store POS,28-02-2023,Yes
+CUST-00646,Daniel Wilson,Gold VIP,25-34,Manchester,In-Store POS,08-05-2024,Yes
+CUST-00647,Chloe Johnson,Bronze,18-24,Edinburgh,In-Store POS,27-09-2023,No
+CUST-00648,Samuel Martin,Gold VIP,55+,Manchester,In-Store POS,09-06-2025,No
+CUST-00649,Daniel Singh,Bronze,18-24,Edinburgh,In-Store POS,25-12-2022,Yes
+CUST-00650,Isla Watson,Silver,25-34,Edinburgh,Organic Search,08-02-2022,Yes
+CUST-00651,Hannah Taylor,Guest / Non-Member,45-54,Birmingham,Instagram / TikTok Ads,08-08-2023,No
+CUST-00652,Oscar Brown,Bronze,18-24,London,Instagram / TikTok Ads,12-08-2023,No
+CUST-00653,Kwame Hughes,Gold VIP,35-44,London,In-Store POS,27-12-2025,No
+CUST-00654,Charlotte Watson,Guest / Non-Member,25-34,London,In-Store POS,08-07-2025,Yes
+CUST-00655,Amelia Roberts,Silver,35-44,Birmingham,Instagram / TikTok Ads,05-08-2026,Yes
+CUST-00656,Olivia Lewis,Bronze,25-34,Edinburgh,In-Store POS,19-06-2026,Yes
+CUST-00657,Tariq Taylor,Silver,18-24,Glasgow,Paid Search,31-05-2022,Yes
+CUST-00658,Amelia Khan,Guest / Non-Member,35-44,London,In-Store POS,28-05-2023,No
+CUST-00659,Lucas Martin,Bronze,25-34,London,Organic Search,21-07-2023,Yes
+CUST-00660,Sophia Wright,Silver,35-44,Oxford,Email / Referral,22-10-2024,No
+CUST-00661,Zainab Taylor,Bronze,45-54,Liverpool,Email / Referral,28-02-2023,Yes
+CUST-00662,Oliver Smith,Bronze,18-24,Bristol,Email / Referral,13-07-2023,No
+CUST-00663,Tariq Jackson,Silver,35-44,Glasgow,In-Store POS,08-01-2024,Yes
+CUST-00664,Noah Martin,Silver,18-24,Birmingham,Instagram / TikTok Ads,09-08-2022,Yes
+CUST-00665,Chloe Wright,Guest / Non-Member,35-44,Liverpool,In-Store POS,21-08-2025,No
+CUST-00666,Hannah Martin,Silver,25-34,Manchester,Instagram / TikTok Ads,07-10-2024,No
+CUST-00667,Amara Wright,Gold VIP,45-54,London,Paid Search,02-03-2023,Yes
+CUST-00668,Jack Singh,Gold VIP,18-24,Manchester,Email / Referral,20-11-2023,Yes
+CUST-00669,Amara Wilson,Bronze,45-54,Manchester,Email / Referral,17-07-2024,No
+CUST-00670,Oliver Walker,Silver,25-34,Edinburgh,Email / Referral,30-03-2022,Yes
+CUST-00671,Freya Taylor,Gold VIP,55+,London,In-Store POS,04-04-2023,No
+CUST-00672,Liam Harris,Guest / Non-Member,25-34,Liverpool,Organic Search,12-12-2022,Yes
+CUST-00673,Mia Davies,Silver,25-34,Manchester,In-Store POS,12-08-2025,No
+CUST-00674,Amara White,Guest / Non-Member,25-34,Glasgow,Instagram / TikTok Ads,26-01-2025,Yes
+CUST-00675,Harry Jackson,Guest / Non-Member,35-44,London,Organic Search,08-09-2023,Yes
+CUST-00676,Kwame Walker,Bronze,45-54,London,Organic Search,24-12-2023,Yes
+CUST-00677,Isla Brown,Silver,18-24,Cambridge,In-Store POS,03-06-2026,No
+CUST-00678,Maya Khan,Gold VIP,45-54,London,Instagram / TikTok Ads,11-02-2023,No
+CUST-00679,Mia Patel,Bronze,18-24,Bristol,Organic Search,02-07-2026,Yes
+CUST-00680,Liam Robinson,Silver,25-34,Liverpool,Organic Search,12-09-2024,Yes
+CUST-00681,Ava Green,Silver,25-34,London,Organic Search,31-07-2024,Yes
+CUST-00682,Alexander Khan,Guest / Non-Member,55+,Birmingham,In-Store POS,18-09-2026,Yes
+CUST-00683,Samuel Davies,Bronze,45-54,Manchester,Instagram / TikTok Ads,04-06-2026,Yes
+CUST-00684,Alexander Morgan,Guest / Non-Member,18-24,Birmingham,In-Store POS,20-09-2022,Yes
+CUST-00685,Ava Jones,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,28-01-2023,Yes
+CUST-00686,Isla Wilson,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,23-01-2025,No
+CUST-00687,Ava Taylor,Gold VIP,18-24,Cambridge,Paid Search,12-12-2024,No
+CUST-00688,Jack Hughes,Guest / Non-Member,35-44,Brighton,Organic Search,23-01-2024,Yes
+CUST-00689,Sophia Wright,Bronze,25-34,London,Organic Search,05-05-2022,Yes
+CUST-00690,Amelia Hughes,Bronze,35-44,Cambridge,Instagram / TikTok Ads,20-06-2022,No
+CUST-00691,Kwame Harris,Silver,25-34,Bristol,Instagram / TikTok Ads,27-10-2025,Yes
+CUST-00692,Freya Lewis,Guest / Non-Member,25-34,Oxford,Organic Search,26-01-2024,No
+CUST-00693,Harry Evans,Bronze,25-34,Manchester,Organic Search,08-05-2022,Yes
+CUST-00694,Harry Walker,Guest / Non-Member,25-34,Birmingham,Instagram / TikTok Ads,17-01-2025,Yes
+CUST-00695,Charlotte Brown,Silver,18-24,London,Email / Referral,28-05-2025,Yes
+CUST-00696,Tariq Williams,Guest / Non-Member,18-24,Manchester,Instagram / TikTok Ads,26-06-2023,No
+CUST-00697,Tariq Johnson,Silver,25-34,Edinburgh,Instagram / TikTok Ads,20-10-2022,Yes
+CUST-00698,Maya Hughes,Silver,25-34,Birmingham,Instagram / TikTok Ads,13-07-2022,Yes
+CUST-00699,Harry White,Bronze,25-34,Manchester,Instagram / TikTok Ads,02-10-2024,No
+CUST-00700,Charlotte Brown,Guest / Non-Member,25-34,Bristol,Email / Referral,11-08-2023,Yes
+CUST-00701,Thomas Smith,Guest / Non-Member,18-24,Manchester,In-Store POS,21-08-2022,No
+CUST-00702,Mia White,Bronze,35-44,Liverpool,Instagram / TikTok Ads,01-11-2025,Yes
+CUST-00703,Tunde Johnson,Bronze,45-54,London,Organic Search,20-01-2025,Yes
+CUST-00704,Daniel Watson,Gold VIP,25-34,Manchester,Paid Search,26-11-2023,No
+CUST-00705,Hannah Roberts,Guest / Non-Member,35-44,London,Organic Search,25-05-2023,Yes
+CUST-00706,Ava Watson,Silver,45-54,Brighton,Paid Search,30-10-2023,Yes
+CUST-00707,Zainab Patel,Silver,25-34,London,Organic Search,16-03-2024,No
+CUST-00708,Liam Taylor,Gold VIP,25-34,Birmingham,In-Store POS,05-03-2026,No
+CUST-00709,Amelia Jones,Guest / Non-Member,25-34,Bristol,Instagram / TikTok Ads,10-11-2024,No
+CUST-00710,Alexander Williams,Guest / Non-Member,35-44,Leeds,Instagram / TikTok Ads,17-01-2023,No
+CUST-00711,Oliver Clarke,Bronze,35-44,Edinburgh,In-Store POS,21-06-2026,Yes
+CUST-00712,Zainab Morgan,Gold VIP,18-24,Bristol,Email / Referral,09-12-2023,Yes
+CUST-00713,Thomas Brown,Guest / Non-Member,45-54,Manchester,In-Store POS,16-09-2025,Yes
+CUST-00714,Leo Wright,Silver,18-24,Birmingham,Paid Search,10-12-2025,Yes
+CUST-00715,Chloe Okafor,Silver,55+,Birmingham,In-Store POS,12-02-2025,Yes
+CUST-00716,Alexander Thompson,Bronze,35-44,Manchester,In-Store POS,30-03-2025,No
+CUST-00717,Ava Davies,Guest / Non-Member,25-34,London,Organic Search,03-07-2026,No
+CUST-00718,Charlotte Harris,Silver,18-24,Manchester,Organic Search,13-02-2024,Yes
+CUST-00719,Noah Davies,Guest / Non-Member,45-54,Oxford,Organic Search,23-09-2022,Yes
+CUST-00720,Alexander Robinson,Silver,35-44,London,In-Store POS,24-02-2024,Yes
+CUST-00721,Hannah Morgan,Guest / Non-Member,25-34,Oxford,Email / Referral,13-02-2026,Yes
+CUST-00722,Olivia Singh,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,01-11-2024,No
+CUST-00723,Zainab Adeyemi,Silver,55+,Cambridge,In-Store POS,09-02-2022,Yes
+CUST-00724,Maya King,Bronze,45-54,London,In-Store POS,01-02-2022,Yes
+CUST-00725,Isla Lewis,Silver,35-44,Oxford,Email / Referral,18-02-2024,Yes
+CUST-00726,Thomas Patel,Bronze,18-24,London,In-Store POS,01-02-2024,No
+CUST-00727,Tariq Smith,Bronze,18-24,Bristol,In-Store POS,27-03-2024,Yes
+CUST-00728,Oliver Khan,Silver,35-44,Liverpool,Instagram / TikTok Ads,16-08-2025,Yes
+CUST-00729,Liam Cooper,Silver,25-34,,Instagram / TikTok Ads,16-08-2025,Yes
+CUST-00730,Alexander Hughes,Silver,25-34,London,Paid Search,19-08-2025,Yes
+CUST-00731,Samuel Cooper,Silver,18-24,Edinburgh,Organic Search,04-01-2026,No
+CUST-00732,Sophia Clarke,Bronze,45-54,Leeds,Instagram / TikTok Ads,26-01-2023,Yes
+CUST-00733,Grace Wright,Gold VIP,25-34,Oxford,Instagram / TikTok Ads,16-08-2026,No
+CUST-00734,Mia Jones,Bronze,25-34,Liverpool,In-Store POS,24-03-2023,No
+CUST-00735,Maya Taylor,Guest / Non-Member,25-34,Liverpool,Paid Search,28-05-2022,Yes
+CUST-00736,Oliver Roberts,Bronze,25-34,Edinburgh,Instagram / TikTok Ads,24-11-2023,No
+CUST-00737,Ava Johnson,Gold VIP,35-44,London,Email / Referral,05-10-2025,Yes
+CUST-00738,Tunde Roberts,Guest / Non-Member,45-54,London,Organic Search,21-08-2026,No
+CUST-00739,Zainab Patel,Silver,45-54,Manchester,Email / Referral,02-01-2026,No
+CUST-00740,Alexander Khan,Silver,18-24,London,Instagram / TikTok Ads,29-04-2023,Yes
+CUST-00741,Kwame Jackson,Silver,25-34,London,Instagram / TikTok Ads,12-12-2025,Yes
+CUST-00742,Isla Adeyemi,Bronze,25-34,London,Organic Search,03-12-2022,Yes
+CUST-00743,Maya Brown,Silver,35-44,Bristol,Organic Search,11-11-2023,Yes
+CUST-00744,Oliver Hughes,Guest / Non-Member,25-34,Bristol,In-Store POS,19-11-2022,Yes
+CUST-00745,Mia Johnson,Silver,18-24,Glasgow,In-Store POS,07-07-2022,Yes
+CUST-00746,Ava Singh,Silver,35-44,Leeds,Instagram / TikTok Ads,31-05-2023,Yes
+CUST-00747,Noah Williams,Bronze,25-34,London,In-Store POS,13-05-2022,Yes
+CUST-00748,Ava Smith,Gold VIP,18-24,Manchester,Instagram / TikTok Ads,20-05-2022,No
+CUST-00749,Noah Evans,Bronze,25-34,Manchester,Instagram / TikTok Ads,16-10-2026,Yes
+CUST-00750,Grace Clarke,Guest / Non-Member,18-24,London,Email / Referral,02-10-2023,Yes
+CUST-00751,Charlotte Roberts,Bronze,45-54,London,Instagram / TikTok Ads,02-06-2026,No
+CUST-00752,Oliver Green,Bronze,35-44,Bristol,Email / Referral,22-07-2026,No
+CUST-00753,George Robinson,Silver,55+,London,Instagram / TikTok Ads,24-11-2023,Yes
+CUST-00754,Hannah Green,Bronze,35-44,Oxford,In-Store POS,14-06-2024,Yes
+CUST-00755,George Wilson,Guest / Non-Member,35-44,Manchester,In-Store POS,05-02-2022,No
+CUST-00756,Isla Johnson,Silver,55+,Edinburgh,Organic Search,29-04-2024,Yes
+CUST-00757,Hannah Evans,Bronze,18-24,Cambridge,Instagram / TikTok Ads,11-01-2024,Yes
+CUST-00758,Olivia Lewis,Gold VIP,45-54,Manchester,Instagram / TikTok Ads,01-12-2025,Yes
+CUST-00759,Samuel Okafor,Guest / Non-Member,25-34,Manchester,Organic Search,02-12-2024,Yes
+CUST-00760,George Watson,Silver,25-34,Liverpool,Organic Search,23-07-2023,No
+CUST-00761,Lucas Lee,Silver,25-34,London,Paid Search,21-07-2022,Yes
+CUST-00762,Maya Evans,Bronze,25-34,London,Instagram / TikTok Ads,28-10-2023,No
+CUST-00763,Isla Singh,Bronze,25-34,Bristol,Instagram / TikTok Ads,01-12-2023,Yes
+CUST-00764,Freya Davies,Gold VIP,25-34,Leeds,Organic Search,11-03-2025,Yes
+CUST-00765,Harry Hughes,Bronze,55+,Birmingham,In-Store POS,28-11-2022,Yes
+CUST-00766,Sophia Walker,Bronze,18-24,Brighton,Instagram / TikTok Ads,15-10-2022,Yes
+CUST-00767,Maya Patel,Silver,18-24,Manchester,In-Store POS,17-05-2022,Yes
+CUST-00768,Kwame King,Bronze,25-34,London,Email / Referral,05-04-2025,Yes
+CUST-00769,Maya Martin,Bronze,45-54,Edinburgh,Organic Search,04-01-2026,Yes
+CUST-00770,Oliver Green,Bronze,18-24,Liverpool,In-Store POS,02-08-2024,Yes
+CUST-00771,Chloe Jones,Silver,25-34,London,Instagram / TikTok Ads,09-08-2022,Yes
+CUST-00772,Tunde Smith,Bronze,35-44,Leeds,In-Store POS,04-05-2025,No
+CUST-00773,Lucas Robinson,Bronze,35-44,London,Organic Search,26-11-2022,No
+CUST-00774,Tunde Lee,Bronze,18-24,Edinburgh,In-Store POS,03-03-2026,No
+CUST-00775,Lucas Lewis,Bronze,35-44,Edinburgh,Instagram / TikTok Ads,04-07-2023,Yes
+CUST-00776,Freya Thompson,Silver,25-34,Manchester,In-Store POS,08-10-2026,No
+CUST-00777,Amelia Taylor,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,26-06-2025,Yes
+CUST-00778,Isla Walker,Silver,18-24,London,In-Store POS,17-11-2025,Yes
+CUST-00779,Olivia Okafor,Silver,45-54,Bristol,Instagram / TikTok Ads,28-02-2026,No
+CUST-00780,Thomas Wilson,Guest / Non-Member,25-34,London,Email / Referral,07-08-2023,Yes
+CUST-00781,Maya Wilson,Guest / Non-Member,25-34,London,Paid Search,21-09-2022,Yes
+CUST-00782,Samuel Smith,Guest / Non-Member,35-44,Glasgow,In-Store POS,02-04-2026,No
+CUST-00783,Tunde Martin,Guest / Non-Member,45-54,Cambridge,In-Store POS,06-06-2025,Yes
+CUST-00784,Daniel Martin,Bronze,18-24,Glasgow,Instagram / TikTok Ads,02-11-2024,Yes
+CUST-00785,Freya Roberts,Guest / Non-Member,25-34,Leeds,In-Store POS,22-03-2024,No
+CUST-00786,Leo Thompson,Guest / Non-Member,18-24,Leeds,Instagram / TikTok Ads,01-11-2022,Yes
+CUST-00787,Grace Patel,Guest / Non-Member,18-24,London,Instagram / TikTok Ads,09-03-2026,No
+CUST-00788,Samuel Wright,Gold VIP,25-34,London,Instagram / TikTok Ads,12-10-2023,No
+CUST-00789,Ava Brown,Silver,25-34,Cambridge,Paid Search,13-10-2022,Yes
+CUST-00790,Isla Lewis,Silver,18-24,Birmingham,Organic Search,30-06-2026,Yes
+CUST-00791,Chloe Cooper,Silver,35-44,Oxford,Instagram / TikTok Ads,05-03-2026,No
+CUST-00792,Mia Davies,Silver,35-44,London,In-Store POS,06-04-2024,Yes
+CUST-00793,Thomas Lewis,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,15-12-2025,Yes
+CUST-00794,Samuel Davies,Guest / Non-Member,45-54,Oxford,In-Store POS,22-07-2022,Yes
+CUST-00795,Olivia Martin,Bronze,25-34,London,In-Store POS,31-03-2024,No
+CUST-00796,Zainab Martin,Gold VIP,35-44,Edinburgh,In-Store POS,19-12-2024,Yes
+CUST-00797,Mia Johnson,Guest / Non-Member,35-44,Bristol,Email / Referral,10-06-2025,No
+CUST-00798,Noah Singh,Bronze,55+,Cambridge,In-Store POS,23-03-2026,Yes
+CUST-00799,Sophia Morgan,Bronze,35-44,Edinburgh,Email / Referral,21-06-2026,No
+CUST-00800,Maya Brown,Guest / Non-Member,45-54,Edinburgh,Email / Referral,03-05-2024,Yes
+CUST-00801,Freya Jones,Gold VIP,25-34,Brighton,Email / Referral,12-11-2023,No
+CUST-00802,Grace Hughes,Guest / Non-Member,35-44,London,Instagram / TikTok Ads,18-01-2023,Yes
+CUST-00803,Oliver Smith,Silver,25-34,Birmingham,Organic Search,20-08-2025,Yes
+CUST-00804,Ava Brown,Gold VIP,45-54,Birmingham,In-Store POS,26-02-2024,Yes
+CUST-00805,Zainab Walker,Guest / Non-Member,35-44,Edinburgh,Instagram / TikTok Ads,23-03-2022,No
+CUST-00806,Leo Taylor,Silver,18-24,Bristol,Email / Referral,03-04-2024,Yes
+CUST-00807,Jack Jackson,Guest / Non-Member,35-44,London,Organic Search,21-06-2026,Yes
+CUST-00808,Chloe Davies,Silver,35-44,London,Email / Referral,01-08-2026,No
+CUST-00809,Tunde Robinson,Guest / Non-Member,18-24,Manchester,Organic Search,22-03-2023,No
+CUST-00810,Tunde Adeyemi,Gold VIP,18-24,,Instagram / TikTok Ads,30-01-2025,Yes
+CUST-00811,Liam King,Guest / Non-Member,18-24,Manchester,Instagram / TikTok Ads,07-09-2026,No
+CUST-00812,Grace Morgan,Silver,25-34,Manchester,In-Store POS,16-05-2025,No
+CUST-00813,Alexander Patel,Silver,35-44,London,In-Store POS,18-05-2024,Yes
+CUST-00814,Ava Morgan,Gold VIP,25-34,Edinburgh,Instagram / TikTok Ads,28-01-2025,Yes
+CUST-00815,Amara White,Bronze,25-34,Edinburgh,In-Store POS,08-04-2025,No
+CUST-00816,Daniel Johnson,Guest / Non-Member,55+,London,Organic Search,10-09-2024,Yes
+CUST-00817,Amelia Singh,Bronze,25-34,London,Organic Search,01-04-2025,No
+CUST-00818,Leo Thompson,Bronze,25-34,London,In-Store POS,02-03-2023,No
+CUST-00819,Olivia Smith,Bronze,25-34,London,Instagram / TikTok Ads,09-12-2025,Yes
+CUST-00820,Liam Hughes,Guest / Non-Member,35-44,Manchester,Paid Search,21-05-2023,No
+CUST-00821,Jack Jones,Silver,25-34,London,Instagram / TikTok Ads,26-10-2024,Yes
+CUST-00822,Chloe Roberts,Bronze,18-24,Oxford,Email / Referral,31-12-2024,No
+CUST-00823,Amelia Thompson,Silver,25-34,Brighton,Organic Search,20-12-2022,Yes
+CUST-00824,Jack Harris,Gold VIP,25-34,London,Email / Referral,10-04-2022,Yes
+CUST-00825,George King,Silver,35-44,Glasgow,In-Store POS,23-01-2024,No
+CUST-00826,Kwame Jackson,Bronze,25-34,Birmingham,Email / Referral,26-05-2024,Yes
+CUST-00827,Hannah Green,Bronze,18-24,Leeds,In-Store POS,30-07-2026,Yes
+CUST-00828,Oscar Patel,Gold VIP,18-24,Bristol,Paid Search,14-08-2022,Yes
+CUST-00829,Chloe White,Guest / Non-Member,18-24,Liverpool,Instagram / TikTok Ads,27-12-2023,Yes
+CUST-00830,Tunde Walker,Bronze,18-24,Glasgow,Instagram / TikTok Ads,17-02-2023,Yes
+CUST-00831,Tunde Adeyemi,Silver,25-34,London,Instagram / TikTok Ads,19-09-2023,Yes
+CUST-00832,Charlotte Jackson,Gold VIP,25-34,Leeds,Email / Referral,14-10-2025,Yes
+CUST-00833,Amara Thompson,Bronze,18-24,Manchester,Organic Search,23-05-2026,Yes
+CUST-00834,Amelia Lewis,Silver,25-34,Leeds,Paid Search,03-10-2026,Yes
+CUST-00835,Amara Johnson,Gold VIP,35-44,London,Instagram / TikTok Ads,06-10-2025,Yes
+CUST-00836,Zainab Williams,Bronze,18-24,Bristol,Email / Referral,24-05-2023,Yes
+CUST-00837,Lucas Robinson,Bronze,25-34,London,In-Store POS,31-05-2026,Yes
+CUST-00838,Daniel White,Bronze,18-24,London,In-Store POS,01-07-2023,No
+CUST-00839,Ava Wright,Silver,25-34,Leeds,Instagram / TikTok Ads,08-12-2025,Yes
+CUST-00840,Sophia Martin,Guest / Non-Member,18-24,London,Email / Referral,10-12-2024,Yes
+CUST-00841,Chloe Taylor,Bronze,55+,London,Instagram / TikTok Ads,26-01-2025,Yes
+CUST-00842,Noah Wilson,Guest / Non-Member,25-34,Leeds,Organic Search,27-11-2024,Yes
+CUST-00843,Oscar Williams,Guest / Non-Member,18-24,Cambridge,Organic Search,12-08-2022,Yes
+CUST-00844,Lucas Wright,Guest / Non-Member,18-24,Cambridge,In-Store POS,18-06-2026,Yes
+CUST-00845,Hannah Wright,Gold VIP,25-34,London,Organic Search,12-06-2024,Yes
+CUST-00846,Amara Evans,Bronze,35-44,Birmingham,In-Store POS,16-11-2023,Yes
+CUST-00847,Maya Patel,Guest / Non-Member,25-34,Birmingham,In-Store POS,14-05-2026,Yes
+CUST-00848,Liam Williams,Guest / Non-Member,35-44,Glasgow,Organic Search,07-03-2024,Yes
+CUST-00849,Tariq Williams,Gold VIP,25-34,Cambridge,Instagram / TikTok Ads,18-03-2024,No
+CUST-00850,Olivia Patel,Silver,25-34,London,Instagram / TikTok Ads,20-09-2024,Yes
+CUST-00851,Amelia Green,Guest / Non-Member,35-44,Oxford,Organic Search,21-01-2026,Yes
+CUST-00852,Sophia Roberts,Silver,35-44,Leeds,In-Store POS,12-09-2026,Yes
+CUST-00853,Oliver White,Guest / Non-Member,25-34,Oxford,Paid Search,08-10-2022,No
+CUST-00854,Tunde Patel,Bronze,35-44,Leeds,Paid Search,07-10-2023,Yes
+CUST-00855,Ava Morgan,Bronze,25-34,London,Instagram / TikTok Ads,15-05-2025,Yes
+CUST-00856,Daniel Davies,Silver,45-54,London,Paid Search,19-06-2024,Yes
+CUST-00857,Sophia Khan,Guest / Non-Member,18-24,Manchester,Email / Referral,26-03-2026,Yes
+CUST-00858,Samuel Okafor,Bronze,18-24,London,Organic Search,10-01-2024,No
+CUST-00859,Leo Singh,Guest / Non-Member,35-44,Brighton,In-Store POS,08-01-2022,Yes
+CUST-00860,Hannah Jackson,Guest / Non-Member,18-24,London,Instagram / TikTok Ads,24-04-2023,Yes
+CUST-00861,Charlotte White,Bronze,18-24,London,Email / Referral,29-06-2024,Yes
+CUST-00862,Sophia White,Bronze,55+,Manchester,Instagram / TikTok Ads,16-02-2022,Yes
+CUST-00863,Charlotte Clarke,Guest / Non-Member,25-34,Manchester,Email / Referral,29-05-2024,Yes
+CUST-00864,Noah Green,Guest / Non-Member,25-34,Edinburgh,Organic Search,13-04-2026,Yes
+CUST-00865,Amelia Evans,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,24-04-2025,No
+CUST-00866,Daniel Wright,Guest / Non-Member,25-34,Leeds,Instagram / TikTok Ads,08-11-2024,Yes
+CUST-00867,Jack Smith,Bronze,25-34,Cambridge,Organic Search,14-12-2022,Yes
+CUST-00868,Samuel Adeyemi,Bronze,25-34,London,Organic Search,08-10-2026,Yes
+CUST-00869,Mia Williams,Guest / Non-Member,18-24,Leeds,In-Store POS,30-03-2023,Yes
+CUST-00870,George Smith,Silver,35-44,Oxford,In-Store POS,28-04-2026,Yes
+CUST-00871,Liam Adeyemi,Bronze,25-34,London,Email / Referral,27-01-2025,Yes
+CUST-00872,Noah Davies,Bronze,35-44,Edinburgh,Email / Referral,10-04-2025,Yes
+CUST-00873,Ava Taylor,Silver,18-24,London,Email / Referral,05-06-2026,Yes
+CUST-00874,Tariq Smith,Bronze,35-44,Bristol,In-Store POS,06-12-2025,Yes
+CUST-00875,Maya Green,Bronze,25-34,Leeds,Instagram / TikTok Ads,10-12-2024,Yes
+CUST-00876,Ava Clarke,Guest / Non-Member,25-34,London,Paid Search,22-08-2023,Yes
+CUST-00877,Lucas Evans,Silver,25-34,Leeds,Organic Search,13-06-2025,Yes
+CUST-00878,Amelia Cooper,Bronze,45-54,London,Email / Referral,25-09-2023,Yes
+CUST-00879,Amelia Lee,Bronze,45-54,London,Paid Search,06-06-2024,No
+CUST-00880,Oliver Williams,Guest / Non-Member,18-24,Edinburgh,Organic Search,03-11-2025,Yes
+CUST-00881,Daniel Jackson,Silver,18-24,Bristol,Email / Referral,01-05-2025,Yes
+CUST-00882,Oliver Taylor,Guest / Non-Member,35-44,Birmingham,Organic Search,17-04-2022,No
+CUST-00883,Leo Smith,Guest / Non-Member,18-24,Bristol,Instagram / TikTok Ads,04-11-2023,Yes
+CUST-00884,Daniel Wilson,Gold VIP,25-34,Birmingham,Instagram / TikTok Ads,01-04-2025,No
+CUST-00885,Olivia Evans,Silver,35-44,Glasgow,Email / Referral,23-12-2025,Yes
+CUST-00886,Amara Martin,Gold VIP,35-44,London,Instagram / TikTok Ads,22-11-2025,Yes
+CUST-00887,Samuel Harris,Guest / Non-Member,25-34,London,Paid Search,30-03-2022,No
+CUST-00888,Samuel Singh,Bronze,25-34,Edinburgh,Instagram / TikTok Ads,02-02-2025,Yes
+CUST-00889,Sophia White,Gold VIP,18-24,London,In-Store POS,16-07-2022,No
+CUST-00890,Maya Williams,Bronze,18-24,Edinburgh,In-Store POS,08-02-2023,Yes
+CUST-00891,Sophia Brown,Guest / Non-Member,45-54,London,Organic Search,24-01-2023,Yes
+CUST-00892,Amara Davies,Silver,25-34,Birmingham,Organic Search,04-04-2026,Yes
+CUST-00893,Chloe Green,Guest / Non-Member,35-44,Liverpool,In-Store POS,19-09-2025,Yes
+CUST-00894,Tariq Martin,Guest / Non-Member,18-24,Glasgow,In-Store POS,10-03-2023,Yes
+CUST-00895,Freya Evans,Silver,25-34,London,Instagram / TikTok Ads,06-10-2024,Yes
+CUST-00896,Tunde Jackson,Bronze,35-44,Bristol,Organic Search,02-01-2024,Yes
+CUST-00897,Samuel Okafor,Bronze,35-44,Bristol,Instagram / TikTok Ads,24-10-2022,Yes
+CUST-00898,Olivia Morgan,Guest / Non-Member,35-44,Birmingham,Organic Search,14-04-2025,Yes
+CUST-00899,Ava Robinson,Bronze,25-34,Bristol,Email / Referral,18-04-2023,No
+CUST-00900,Leo Cooper,Bronze,45-54,London,Organic Search,01-10-2023,Yes
+CUST-00901,Amara Clarke,Bronze,18-24,Birmingham,Instagram / TikTok Ads,25-08-2023,Yes
+CUST-00902,Kwame Brown,Bronze,25-34,Manchester,Paid Search,24-02-2022,Yes
+CUST-00903,Amelia Cooper,Guest / Non-Member,35-44,Liverpool,Instagram / TikTok Ads,15-10-2025,Yes
+CUST-00904,Oliver Singh,Bronze,18-24,Leeds,In-Store POS,06-01-2023,Yes
+CUST-00905,Olivia Morgan,Gold VIP,55+,London,Paid Search,15-03-2022,Yes
+CUST-00906,Oliver Hughes,Guest / Non-Member,18-24,London,In-Store POS,28-10-2024,Yes
+CUST-00907,Oscar Evans,Silver,35-44,Manchester,Instagram / TikTok Ads,22-11-2025,No
+CUST-00908,Lucas Brown,Bronze,25-34,Birmingham,Organic Search,22-11-2022,Yes
+CUST-00909,Noah Patel,Guest / Non-Member,25-34,Bristol,Paid Search,13-02-2026,No
+CUST-00910,Lucas Brown,Silver,35-44,Liverpool,In-Store POS,23-02-2026,Yes
+CUST-00911,Freya Robinson,Silver,18-24,Glasgow,Organic Search,25-11-2025,Yes
+CUST-00912,Harry Jackson,Bronze,45-54,Birmingham,Instagram / TikTok Ads,11-11-2025,Yes
+CUST-00913,Kwame Robinson,Bronze,25-34,London,Organic Search,15-06-2023,Yes
+CUST-00914,Chloe Walker,Guest / Non-Member,25-34,Leeds,Organic Search,12-08-2026,Yes
+CUST-00915,Hannah Taylor,Guest / Non-Member,35-44,London,In-Store POS,12-04-2026,Yes
+CUST-00916,Thomas Johnson,Gold VIP,45-54,Manchester,In-Store POS,07-06-2026,No
+CUST-00917,Liam Martin,Gold VIP,25-34,London,Instagram / TikTok Ads,21-03-2024,Yes
+CUST-00918,Chloe Jones,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,02-08-2022,No
+CUST-00919,Grace Martin,Bronze,35-44,London,In-Store POS,28-06-2026,No
+CUST-00920,Daniel King,Silver,25-34,London,Paid Search,01-08-2022,No
+CUST-00921,Leo Roberts,Guest / Non-Member,25-34,Glasgow,Email / Referral,13-07-2024,Yes
+CUST-00922,Charlotte Martin,Bronze,18-24,London,Organic Search,22-12-2025,No
+CUST-00923,Grace Davies,Bronze,25-34,Oxford,Paid Search,12-01-2023,Yes
+CUST-00924,Grace Taylor,Silver,25-34,Liverpool,In-Store POS,09-08-2026,Yes
+CUST-00925,Alexander King,Gold VIP,35-44,Edinburgh,Organic Search,27-01-2024,No
+CUST-00926,Amara Jones,Bronze,18-24,Manchester,Organic Search,12-09-2022,Yes
+CUST-00927,Sophia White,Silver,45-54,London,Instagram / TikTok Ads,04-11-2024,Yes
+CUST-00928,Maya Cooper,Guest / Non-Member,25-34,Glasgow,Email / Referral,04-12-2025,Yes
+CUST-00929,Maya Davies,Bronze,25-34,London,Organic Search,09-09-2026,Yes
+CUST-00930,Lucas Morgan,Bronze,18-24,Bristol,Paid Search,24-04-2026,No
+CUST-00931,Charlotte Johnson,Guest / Non-Member,45-54,London,Instagram / TikTok Ads,24-11-2024,Yes
+CUST-00932,Samuel Roberts,Silver,25-34,Manchester,Instagram / TikTok Ads,20-09-2025,Yes
+CUST-00933,Daniel Taylor,Bronze,18-24,Edinburgh,Instagram / TikTok Ads,10-10-2025,Yes
+CUST-00934,Chloe Lee,Guest / Non-Member,25-34,Leeds,Instagram / TikTok Ads,30-09-2024,Yes
+CUST-00935,Freya Khan,Guest / Non-Member,55+,Manchester,Organic Search,25-06-2024,No
+CUST-00936,Tunde Jackson,Guest / Non-Member,18-24,Oxford,In-Store POS,25-10-2022,No
+CUST-00937,Thomas Green,Gold VIP,25-34,Birmingham,In-Store POS,18-08-2022,Yes
+CUST-00938,Alexander White,Guest / Non-Member,45-54,Glasgow,Organic Search,13-12-2022,Yes
+CUST-00939,Maya Watson,Guest / Non-Member,18-24,London,Instagram / TikTok Ads,25-03-2025,Yes
+CUST-00940,Ava Singh,Bronze,35-44,London,Organic Search,27-07-2022,Yes
+CUST-00941,Maya Lewis,Bronze,18-24,London,In-Store POS,13-07-2023,No
+CUST-00942,Amelia Jackson,Guest / Non-Member,25-34,Glasgow,Paid Search,20-02-2024,No
+CUST-00943,Freya Robinson,Bronze,25-34,London,Instagram / TikTok Ads,18-01-2024,Yes
+CUST-00944,Chloe Taylor,Bronze,35-44,London,Instagram / TikTok Ads,31-10-2025,No
+CUST-00945,Isla Singh,Silver,35-44,London,Instagram / TikTok Ads,14-08-2026,Yes
+CUST-00946,Tunde Cooper,Gold VIP,18-24,Manchester,Email / Referral,26-09-2022,Yes
+CUST-00947,Liam Taylor,Guest / Non-Member,25-34,Birmingham,Instagram / TikTok Ads,18-10-2025,Yes
+CUST-00948,Maya Walker,Bronze,25-34,Edinburgh,Instagram / TikTok Ads,01-05-2026,Yes
+CUST-00949,Kwame Robinson,Guest / Non-Member,18-24,Liverpool,Instagram / TikTok Ads,05-03-2026,Yes
+CUST-00950,Noah Jackson,Bronze,18-24,Manchester,In-Store POS,15-01-2024,Yes
+CUST-00951,Jack White,Bronze,45-54,London,In-Store POS,19-05-2026,No
+CUST-00952,Alexander Jones,Guest / Non-Member,55+,London,Organic Search,19-02-2023,Yes
+CUST-00953,Lucas Roberts,Guest / Non-Member,25-34,Oxford,In-Store POS,01-09-2022,Yes
+CUST-00954,Oscar Patel,Gold VIP,45-54,London,Instagram / TikTok Ads,05-04-2024,Yes
+CUST-00955,Tunde Watson,Guest / Non-Member,55+,London,In-Store POS,31-07-2022,No
+CUST-00956,Noah Clarke,Bronze,35-44,Edinburgh,Organic Search,16-11-2025,No
+CUST-00957,Daniel White,Silver,45-54,London,Instagram / TikTok Ads,17-05-2026,Yes
+CUST-00958,Oliver Green,Bronze,45-54,London,Organic Search,18-02-2024,Yes
+CUST-00959,Hannah Robinson,Gold VIP,25-34,Manchester,In-Store POS,19-09-2022,No
+CUST-00960,Thomas Hughes,Bronze,18-24,Liverpool,Paid Search,25-01-2022,Yes
+CUST-00961,Amelia Wright,Silver,35-44,London,Instagram / TikTok Ads,09-07-2026,No
+CUST-00962,Oliver Johnson,Guest / Non-Member,25-34,Glasgow,Organic Search,23-10-2023,No
+CUST-00963,Chloe Thompson,Gold VIP,25-34,Edinburgh,Organic Search,05-11-2024,Yes
+CUST-00964,Tunde Wilson,Silver,35-44,Edinburgh,Organic Search,20-02-2026,Yes
+CUST-00965,Oliver Wright,Bronze,35-44,Leeds,Instagram / TikTok Ads,20-07-2025,No
+CUST-00966,Amara Jones,Bronze,35-44,Birmingham,In-Store POS,18-12-2024,No
+CUST-00967,Oscar Taylor,Guest / Non-Member,18-24,Bristol,Organic Search,19-08-2026,No
+CUST-00968,Mia Walker,Guest / Non-Member,45-54,Bristol,Email / Referral,02-03-2026,Yes
+CUST-00969,Tariq Khan,Bronze,45-54,Manchester,Instagram / TikTok Ads,09-08-2026,Yes
+CUST-00970,Ava Taylor,Silver,45-54,London,In-Store POS,11-11-2023,Yes
+CUST-00971,Maya Green,Guest / Non-Member,45-54,Cambridge,Instagram / TikTok Ads,05-11-2023,Yes
+CUST-00972,Sophia Lewis,Bronze,18-24,Oxford,Email / Referral,09-12-2023,No
+CUST-00973,Zainab Smith,Guest / Non-Member,35-44,London,Organic Search,02-07-2024,Yes
+CUST-00974,Oscar Robinson,Silver,35-44,London,Instagram / TikTok Ads,20-04-2022,Yes
+CUST-00975,Oscar Hughes,Bronze,25-34,London,Instagram / TikTok Ads,23-01-2025,Yes
+CUST-00976,Daniel White,Guest / Non-Member,45-54,Leeds,Organic Search,05-03-2022,Yes
+CUST-00977,Daniel Johnson,Silver,18-24,Birmingham,Paid Search,07-08-2025,Yes
+CUST-00978,Alexander Hughes,Gold VIP,25-34,Glasgow,In-Store POS,05-08-2023,Yes
+CUST-00979,Oscar Hughes,Gold VIP,18-24,Leeds,Instagram / TikTok Ads,26-09-2025,No
+CUST-00980,Ava Morgan,Silver,25-34,London,Email / Referral,24-06-2026,Yes
+CUST-00981,Tariq Jones,Bronze,45-54,Birmingham,Email / Referral,22-12-2025,No
+CUST-00982,Amara Jackson,Gold VIP,25-34,Edinburgh,Paid Search,29-05-2025,Yes
+CUST-00983,Oliver Patel,Bronze,25-34,Manchester,Organic Search,04-06-2026,No
+CUST-00984,Lucas Harris,Bronze,18-24,Birmingham,Organic Search,21-06-2026,Yes
+CUST-00985,Chloe Hughes,Bronze,35-44,Birmingham,Organic Search,27-12-2022,No
+CUST-00986,Amelia Green,Silver,45-54,London,Organic Search,14-03-2023,No
+CUST-00987,Daniel Adeyemi,Silver,35-44,London,Email / Referral,13-07-2022,Yes
+CUST-00988,Amara Patel,Bronze,18-24,London,Instagram / TikTok Ads,30-12-2024,No
+CUST-00989,Amelia Hughes,Bronze,25-34,,Instagram / TikTok Ads,02-02-2022,No
+CUST-00990,Liam Johnson,Silver,25-34,Cambridge,Email / Referral,10-07-2022,Yes
+CUST-00991,Zainab Brown,Guest / Non-Member,35-44,Birmingham,Email / Referral,22-02-2022,Yes
+CUST-00992,Ava Taylor,Silver,25-34,Edinburgh,Paid Search,23-04-2026,Yes
+CUST-00993,Tunde Khan,Gold VIP,45-54,London,Instagram / TikTok Ads,07-06-2024,Yes
+CUST-00994,Leo Clarke,Gold VIP,35-44,London,Instagram / TikTok Ads,17-04-2026,Yes
+CUST-00995,Samuel Taylor,Guest / Non-Member,18-24,Birmingham,Instagram / TikTok Ads,26-08-2026,Yes
+CUST-00996,Oliver Walker,Bronze,35-44,Manchester,Instagram / TikTok Ads,10-07-2025,Yes
+CUST-00997,Charlotte Smith,Bronze,25-34,Leeds,Paid Search,30-07-2023,No
+CUST-00998,Jack Cooper,Silver,45-54,Brighton,Organic Search,12-04-2025,Yes
+CUST-00999,Chloe Cooper,Guest / Non-Member,25-34,,In-Store POS,14-10-2022,Yes
+CUST-01000,Leo Walker,Bronze,18-24,Birmingham,Instagram / TikTok Ads,17-07-2025,Yes
+CUST-01001,Zainab Walker,Guest / Non-Member,45-54,London,Instagram / TikTok Ads,06-01-2022,Yes
+CUST-01002,Freya Roberts,Bronze,25-34,London,In-Store POS,12-09-2022,Yes
+CUST-01003,Isla Wilson,Silver,18-24,Edinburgh,Instagram / TikTok Ads,15-05-2025,Yes
+CUST-01004,Oscar Cooper,Silver,35-44,Glasgow,Paid Search,05-01-2026,Yes
+CUST-01005,Oscar Wright,Bronze,45-54,London,Instagram / TikTok Ads,15-02-2025,Yes
+CUST-01006,Amelia Harris,Guest / Non-Member,35-44,London,In-Store POS,12-09-2026,No
+CUST-01007,Kwame Lewis,Silver,25-34,London,Instagram / TikTok Ads,06-04-2022,Yes
+CUST-01008,Amelia Smith,Bronze,45-54,London,In-Store POS,13-11-2025,No
+CUST-01009,Zainab Clarke,Bronze,35-44,Birmingham,In-Store POS,03-01-2022,Yes
+CUST-01010,Kwame Williams,Guest / Non-Member,25-34,Birmingham,In-Store POS,17-03-2024,No
+CUST-01011,Olivia Walker,Guest / Non-Member,18-24,London,Organic Search,15-07-2025,Yes
+CUST-01012,Samuel Walker,Guest / Non-Member,18-24,London,Instagram / TikTok Ads,09-04-2026,Yes
+CUST-01013,Mia Johnson,Bronze,35-44,London,Instagram / TikTok Ads,31-12-2023,Yes
+CUST-01014,Olivia Smith,Silver,25-34,London,In-Store POS,07-11-2025,Yes
+CUST-01015,Noah Thompson,Silver,45-54,Bristol,Instagram / TikTok Ads,07-06-2024,No
+CUST-01016,Daniel Clarke,Guest / Non-Member,18-24,Birmingham,Organic Search,14-04-2023,No
+CUST-01017,Harry Evans,Silver,35-44,London,In-Store POS,26-05-2026,Yes
+CUST-01018,Sophia Patel,Bronze,18-24,Leeds,Email / Referral,19-03-2023,No
+CUST-01019,Chloe Lewis,Bronze,25-34,London,Email / Referral,29-07-2026,No
+CUST-01020,Mia Okafor,Silver,18-24,London,In-Store POS,31-08-2026,No
+CUST-01021,Oscar Johnson,Silver,35-44,London,Instagram / TikTok Ads,29-03-2024,Yes
+CUST-01022,Thomas Roberts,Guest / Non-Member,35-44,London,Email / Referral,20-11-2024,Yes
+CUST-01023,Amelia Wilson,Guest / Non-Member,18-24,Bristol,In-Store POS,27-08-2024,Yes
+CUST-01024,Harry King,Silver,18-24,Cambridge,In-Store POS,11-11-2025,No
+CUST-01025,Maya Johnson,Guest / Non-Member,25-34,London,Organic Search,08-04-2024,No
+CUST-01026,Chloe Martin,Gold VIP,25-34,Leeds,Instagram / TikTok Ads,15-02-2025,No
+CUST-01027,Noah Harris,Silver,25-34,Birmingham,In-Store POS,21-10-2023,Yes
+CUST-01028,Maya Davies,Guest / Non-Member,55+,London,Organic Search,03-12-2023,Yes
+CUST-01029,Kwame Green,Bronze,25-34,Manchester,Instagram / TikTok Ads,01-07-2022,No
+CUST-01030,Thomas Singh,Guest / Non-Member,35-44,Liverpool,Organic Search,17-08-2024,Yes
+CUST-01031,Daniel Harris,Silver,25-34,London,Instagram / TikTok Ads,12-09-2022,Yes
+CUST-01032,Lucas Davies,Silver,55+,Bristol,Organic Search,04-09-2025,Yes
+CUST-01033,Daniel Okafor,Guest / Non-Member,35-44,Leeds,Organic Search,13-02-2025,Yes
+CUST-01034,Daniel Cooper,Silver,18-24,Glasgow,In-Store POS,17-01-2026,Yes
+CUST-01035,Jack Harris,Gold VIP,25-34,Liverpool,Paid Search,11-04-2024,No
+CUST-01036,Mia King,Bronze,25-34,Glasgow,Instagram / TikTok Ads,20-03-2023,Yes
+CUST-01037,Samuel Green,Guest / Non-Member,25-34,Edinburgh,Organic Search,20-06-2025,Yes
+CUST-01038,Leo Morgan,Guest / Non-Member,25-34,Leeds,Organic Search,03-12-2025,No
+CUST-01039,Jack Martin,Silver,35-44,Leeds,Instagram / TikTok Ads,26-04-2026,Yes
+CUST-01040,Grace Johnson,Bronze,25-34,Brighton,Email / Referral,10-08-2024,Yes
+CUST-01041,Amara Clarke,Guest / Non-Member,18-24,Edinburgh,Organic Search,27-06-2025,Yes
+CUST-01042,Zainab King,Bronze,18-24,Birmingham,Organic Search,12-09-2022,No
+CUST-01043,Daniel King,Silver,35-44,London,Instagram / TikTok Ads,08-02-2022,No
+CUST-01044,Mia Morgan,Silver,18-24,London,Instagram / TikTok Ads,20-01-2023,No
+CUST-01045,Daniel Brown,Guest / Non-Member,25-34,Edinburgh,Instagram / TikTok Ads,28-03-2023,Yes
+CUST-01046,Jack Harris,Bronze,45-54,Edinburgh,Paid Search,01-02-2024,Yes
+CUST-01047,Noah Taylor,Silver,35-44,Oxford,Organic Search,04-10-2022,Yes
+CUST-01048,Kwame Johnson,Guest / Non-Member,18-24,Birmingham,In-Store POS,24-04-2022,Yes
+CUST-01049,Amelia Wright,Bronze,25-34,London,In-Store POS,27-09-2024,Yes
+CUST-01050,Kwame Lewis,Bronze,45-54,London,Instagram / TikTok Ads,27-06-2025,Yes
+CUST-01051,Amara Okafor,Silver,25-34,Edinburgh,In-Store POS,23-08-2023,No
+CUST-01052,Daniel King,Guest / Non-Member,45-54,Manchester,In-Store POS,01-10-2023,No
+CUST-01053,Jack Thompson,Silver,35-44,Leeds,In-Store POS,01-02-2026,Yes
+CUST-01054,Tunde Adeyemi,Guest / Non-Member,25-34,Glasgow,Instagram / TikTok Ads,10-08-2025,Yes
+CUST-01055,George Green,Guest / Non-Member,25-34,London,Organic Search,16-02-2023,Yes
+CUST-01056,Sophia Walker,Silver,35-44,Birmingham,Instagram / TikTok Ads,29-10-2022,No
+CUST-01057,Amelia King,Guest / Non-Member,25-34,Liverpool,In-Store POS,07-12-2023,Yes
+CUST-01058,Samuel Hughes,Silver,45-54,Manchester,Instagram / TikTok Ads,03-04-2022,No
+CUST-01059,Harry Walker,Silver,25-34,Glasgow,Paid Search,04-03-2024,No
+CUST-01060,Alexander Evans,Gold VIP,45-54,London,Email / Referral,21-10-2024,Yes
+CUST-01061,Samuel King,Silver,25-34,Edinburgh,Paid Search,19-06-2023,Yes
+CUST-01062,Alexander Roberts,Bronze,35-44,Manchester,Instagram / TikTok Ads,08-08-2025,No
+CUST-01063,Tunde Morgan,Gold VIP,35-44,Bristol,Organic Search,28-07-2026,Yes
+CUST-01064,Olivia Jones,Bronze,18-24,London,Instagram / TikTok Ads,22-02-2023,Yes
+CUST-01065,Hannah Lewis,Bronze,18-24,London,Email / Referral,08-08-2025,Yes
+CUST-01066,Harry Watson,Bronze,25-34,London,In-Store POS,09-09-2022,Yes
+CUST-01067,Harry Martin,Guest / Non-Member,25-34,London,Email / Referral,09-11-2025,Yes
+CUST-01068,Daniel Walker,Bronze,18-24,Manchester,Instagram / TikTok Ads,17-08-2022,Yes
+CUST-01069,Tariq Roberts,Guest / Non-Member,25-34,Birmingham,In-Store POS,26-02-2022,Yes
+CUST-01070,Tunde Lee,Guest / Non-Member,18-24,Manchester,In-Store POS,04-10-2026,No
+CUST-01071,Jack Hughes,Silver,45-54,London,In-Store POS,15-05-2023,Yes
+CUST-01072,Liam Davies,Silver,45-54,London,Instagram / TikTok Ads,02-07-2022,No
+CUST-01073,Freya Singh,Silver,25-34,Glasgow,Organic Search,25-11-2023,Yes
+CUST-01074,Ava Patel,Guest / Non-Member,55+,Edinburgh,Instagram / TikTok Ads,08-06-2024,No
+CUST-01075,Hannah Morgan,Bronze,25-34,Brighton,Email / Referral,02-10-2022,No
+CUST-01076,Chloe Thompson,Guest / Non-Member,18-24,London,In-Store POS,28-10-2024,Yes
+CUST-01077,Daniel Robinson,Guest / Non-Member,25-34,London,In-Store POS,20-12-2023,Yes
+CUST-01078,Hannah Martin,Bronze,25-34,Cambridge,Organic Search,20-11-2024,Yes
+CUST-01079,Kwame White,Bronze,25-34,London,In-Store POS,21-10-2025,No
+CUST-01080,Liam Roberts,Gold VIP,18-24,Cambridge,Instagram / TikTok Ads,10-08-2026,Yes
+CUST-01081,Amara Williams,Bronze,18-24,Brighton,Instagram / TikTok Ads,25-05-2025,Yes
+CUST-01082,Isla Khan,Guest / Non-Member,25-34,Manchester,In-Store POS,14-10-2026,Yes
+CUST-01083,Ava Jones,Silver,18-24,Edinburgh,In-Store POS,06-05-2026,Yes
+CUST-01084,Jack Patel,Gold VIP,25-34,London,Email / Referral,21-11-2023,No
+CUST-01085,Alexander Wright,Guest / Non-Member,45-54,London,Email / Referral,02-08-2024,No
+CUST-01086,Lucas Adeyemi,Bronze,35-44,Edinburgh,Organic Search,21-01-2025,No
+CUST-01087,Harry Walker,Guest / Non-Member,35-44,London,Instagram / TikTok Ads,26-04-2026,No
+CUST-01088,Amelia Clarke,Guest / Non-Member,35-44,Bristol,In-Store POS,01-05-2022,Yes
+CUST-01089,Noah Lewis,Silver,25-34,London,Organic Search,28-06-2025,Yes
+CUST-01090,Oscar Clarke,Guest / Non-Member,35-44,Glasgow,Instagram / TikTok Ads,27-03-2024,No
+CUST-01091,Liam Wright,Guest / Non-Member,45-54,Birmingham,Instagram / TikTok Ads,08-07-2026,Yes
+CUST-01092,Hannah Hughes,Silver,35-44,Birmingham,Paid Search,08-10-2025,Yes
+CUST-01093,Oliver Okafor,Bronze,25-34,Leeds,Instagram / TikTok Ads,21-03-2025,No
+CUST-01094,Harry Smith,Bronze,18-24,London,Paid Search,24-06-2022,Yes
+CUST-01095,Chloe Clarke,Silver,25-34,Oxford,Instagram / TikTok Ads,02-04-2022,Yes
+CUST-01096,Mia Roberts,Guest / Non-Member,18-24,London,Paid Search,06-01-2022,Yes
+CUST-01097,Oliver Clarke,Silver,35-44,Cambridge,Instagram / TikTok Ads,01-04-2026,Yes
+CUST-01098,George Roberts,Silver,25-34,London,Organic Search,31-07-2022,Yes
+CUST-01099,Tunde Smith,Bronze,35-44,Brighton,Instagram / TikTok Ads,30-01-2022,Yes
+CUST-01100,Samuel Watson,Guest / Non-Member,25-34,London,Organic Search,30-03-2024,Yes
+CUST-01101,Amelia Cooper,Silver,25-34,London,In-Store POS,13-01-2022,No
+CUST-01102,Maya Singh,Guest / Non-Member,25-34,Birmingham,Organic Search,11-02-2025,Yes
+CUST-01103,Grace Adeyemi,Bronze,25-34,Birmingham,Email / Referral,22-08-2023,Yes
+CUST-01104,Hannah Okafor,Guest / Non-Member,25-34,Edinburgh,Instagram / TikTok Ads,24-01-2026,Yes
+CUST-01105,Tunde Evans,Guest / Non-Member,18-24,Edinburgh,Instagram / TikTok Ads,02-06-2025,No
+CUST-01106,Alexander Martin,Guest / Non-Member,35-44,Manchester,Instagram / TikTok Ads,02-08-2025,Yes
+CUST-01107,Kwame Hughes,Bronze,45-54,Leeds,Instagram / TikTok Ads,04-07-2025,Yes
+CUST-01108,Chloe Robinson,Silver,25-34,Edinburgh,Instagram / TikTok Ads,05-06-2024,Yes
+CUST-01109,Daniel Morgan,Bronze,25-34,London,Organic Search,13-10-2024,Yes
+CUST-01110,Oliver Wright,Guest / Non-Member,45-54,Leeds,Email / Referral,27-01-2026,Yes
+CUST-01111,Samuel Khan,Bronze,25-34,Brighton,Instagram / TikTok Ads,02-08-2026,Yes
+CUST-01112,Grace Okafor,Gold VIP,25-34,Liverpool,Instagram / TikTok Ads,21-04-2025,Yes
+CUST-01113,Tariq Lee,Silver,25-34,London,Instagram / TikTok Ads,20-07-2023,Yes
+CUST-01114,Tunde Clarke,Bronze,25-34,Birmingham,Organic Search,03-11-2024,No
+CUST-01115,Hannah Khan,Guest / Non-Member,35-44,London,Paid Search,08-12-2024,Yes
+CUST-01116,Tariq Morgan,Bronze,55+,Bristol,Instagram / TikTok Ads,17-03-2025,No
+CUST-01117,Amelia Lewis,Bronze,55+,London,Instagram / TikTok Ads,28-01-2023,No
+CUST-01118,Sophia Watson,Silver,25-34,Birmingham,Instagram / TikTok Ads,08-06-2022,No
+CUST-01119,George Hughes,Silver,25-34,Cambridge,Instagram / TikTok Ads,30-01-2026,No
+CUST-01120,Oscar Green,Bronze,25-34,Liverpool,Instagram / TikTok Ads,01-05-2026,Yes
+CUST-01121,Hannah Lee,Bronze,35-44,Birmingham,In-Store POS,25-01-2022,Yes
+CUST-01122,Maya Evans,Silver,25-34,Manchester,In-Store POS,31-10-2022,No
+CUST-01123,Thomas Taylor,Gold VIP,18-24,London,Instagram / TikTok Ads,31-12-2023,Yes
+CUST-01124,Tunde Robinson,Silver,25-34,London,Organic Search,14-03-2023,No
+CUST-01125,Ava Green,Guest / Non-Member,35-44,London,Instagram / TikTok Ads,15-05-2026,Yes
+CUST-01126,Ava Taylor,Bronze,25-34,Leeds,In-Store POS,25-01-2026,Yes
+CUST-01127,Amara Brown,Bronze,18-24,Manchester,Instagram / TikTok Ads,30-01-2025,No
+CUST-01128,Zainab Clarke,Bronze,35-44,London,Paid Search,25-05-2024,Yes
+CUST-01129,Amelia Thompson,Bronze,35-44,Edinburgh,Email / Referral,03-11-2024,Yes
+CUST-01130,Lucas Wilson,Bronze,35-44,Leeds,Instagram / TikTok Ads,07-03-2022,Yes
+CUST-01131,Sophia Martin,Silver,25-34,Bristol,Organic Search,25-04-2026,No
+CUST-01132,Daniel Adeyemi,Silver,35-44,Oxford,Instagram / TikTok Ads,26-11-2024,No
+CUST-01133,Samuel Smith,Guest / Non-Member,25-34,Edinburgh,Organic Search,24-11-2022,No
+CUST-01134,Tariq Singh,Silver,45-54,Manchester,In-Store POS,21-04-2023,Yes
+CUST-01135,Noah Martin,Guest / Non-Member,25-34,Oxford,Instagram / TikTok Ads,12-05-2022,Yes
+CUST-01136,Lucas Khan,Bronze,25-34,Cambridge,Email / Referral,10-07-2023,Yes
+CUST-01137,Leo King,Silver,18-24,London,Instagram / TikTok Ads,23-02-2022,Yes
+CUST-01138,Chloe Thompson,Bronze,25-34,Birmingham,In-Store POS,21-03-2023,Yes
+CUST-01139,Zainab Taylor,Bronze,18-24,London,Instagram / TikTok Ads,30-03-2026,No
+CUST-01140,Chloe Smith,Bronze,25-34,Edinburgh,Instagram / TikTok Ads,22-03-2022,Yes
+CUST-01141,George White,Guest / Non-Member,55+,Leeds,Paid Search,11-07-2023,Yes
+CUST-01142,Amelia Wilson,Silver,35-44,Liverpool,Instagram / TikTok Ads,14-06-2026,Yes
+CUST-01143,Noah Khan,Silver,25-34,Birmingham,Organic Search,31-01-2026,No
+CUST-01144,Zainab Martin,Gold VIP,25-34,London,Organic Search,04-05-2024,No
+CUST-01145,Amara Okafor,Guest / Non-Member,45-54,Birmingham,In-Store POS,29-12-2025,Yes
+CUST-01146,Ava Thompson,Silver,25-34,Liverpool,Instagram / TikTok Ads,12-07-2023,No
+CUST-01147,Liam Smith,Bronze,35-44,Birmingham,Instagram / TikTok Ads,30-10-2023,Yes
+CUST-01148,Tariq Smith,Guest / Non-Member,25-34,Liverpool,Instagram / TikTok Ads,06-06-2025,Yes
+CUST-01149,Lucas Morgan,Guest / Non-Member,35-44,London,In-Store POS,24-04-2025,No
+CUST-01150,Hannah Taylor,Gold VIP,25-34,London,Paid Search,17-06-2023,No
+CUST-01151,Oscar White,Silver,45-54,Cambridge,In-Store POS,16-10-2025,No
+CUST-01152,Harry King,Bronze,35-44,Liverpool,In-Store POS,30-06-2026,Yes
+CUST-01153,Leo Green,Silver,25-34,Birmingham,Organic Search,12-12-2023,Yes
+CUST-01154,Maya Taylor,Silver,55+,Brighton,Instagram / TikTok Ads,07-07-2025,No
+CUST-01155,Samuel King,Gold VIP,25-34,London,Instagram / TikTok Ads,19-12-2022,Yes
+CUST-01156,Tariq Watson,Guest / Non-Member,25-34,Leeds,Organic Search,07-05-2023,Yes
+CUST-01157,Kwame Robinson,Silver,35-44,Birmingham,Email / Referral,25-02-2023,Yes
+CUST-01158,Liam Okafor,Silver,18-24,London,Paid Search,06-04-2023,Yes
+CUST-01159,Olivia Watson,Bronze,18-24,Liverpool,In-Store POS,11-12-2022,Yes
+CUST-01160,Leo Khan,Bronze,45-54,London,Instagram / TikTok Ads,03-06-2022,Yes
+CUST-01161,Tariq Robinson,Gold VIP,25-34,Birmingham,Email / Referral,06-12-2025,No
+CUST-01162,Sophia Williams,Guest / Non-Member,35-44,London,In-Store POS,17-10-2024,No
+CUST-01163,Zainab Okafor,Guest / Non-Member,18-24,Birmingham,Organic Search,03-07-2025,Yes
+CUST-01164,Tunde Hughes,Guest / Non-Member,25-34,Glasgow,In-Store POS,05-02-2025,No
+CUST-01165,Alexander Wright,Guest / Non-Member,18-24,Manchester,Instagram / TikTok Ads,27-01-2025,Yes
+CUST-01166,Sophia Brown,Gold VIP,35-44,Brighton,Email / Referral,22-04-2023,No
+CUST-01167,Olivia White,Gold VIP,35-44,Bristol,Organic Search,18-01-2023,No
+CUST-01168,Zainab Jackson,Silver,25-34,Manchester,Paid Search,09-12-2024,Yes
+CUST-01169,Chloe Johnson,Guest / Non-Member,18-24,London,Instagram / TikTok Ads,27-06-2023,No
+CUST-01170,George Okafor,Gold VIP,18-24,Leeds,Paid Search,05-09-2026,Yes
+CUST-01171,Sophia Harris,Guest / Non-Member,35-44,Birmingham,Paid Search,03-03-2025,Yes
+CUST-01172,Hannah Patel,Bronze,25-34,,Instagram / TikTok Ads,25-01-2025,No
+CUST-01173,Thomas Jackson,Bronze,35-44,London,Organic Search,27-04-2026,Yes
+CUST-01174,Liam Singh,Bronze,35-44,Glasgow,In-Store POS,08-01-2025,Yes
+CUST-01175,Oliver Cooper,Bronze,35-44,Leeds,Organic Search,29-07-2026,No
+CUST-01176,Samuel Okafor,Bronze,25-34,London,Paid Search,26-04-2023,Yes
+CUST-01177,Harry Robinson,Silver,18-24,Liverpool,Email / Referral,04-11-2023,Yes
+CUST-01178,Samuel Watson,Bronze,25-34,Edinburgh,Organic Search,26-03-2024,No
+CUST-01179,Mia Lee,Guest / Non-Member,25-34,London,Instagram / TikTok Ads,12-01-2023,Yes
+CUST-01180,Isla Martin,Bronze,18-24,London,In-Store POS,16-02-2026,Yes
+CUST-01181,Grace Walker,Bronze,25-34,London,Instagram / TikTok Ads,17-08-2023,Yes
+CUST-01182,Hannah Wright,Bronze,45-54,Cambridge,Instagram / TikTok Ads,06-12-2023,Yes
+CUST-01183,Alexander Martin,Bronze,25-34,Manchester,In-Store POS,28-08-2023,No
+CUST-01184,Sophia Walker,Gold VIP,35-44,Leeds,Organic Search,06-02-2022,Yes
+CUST-01185,Jack Walker,Silver,18-24,Birmingham,Instagram / TikTok Ads,06-05-2026,Yes
+CUST-01186,George Watson,Bronze,45-54,Edinburgh,Paid Search,20-05-2025,Yes
+CUST-01187,Freya Smith,Bronze,25-34,London,In-Store POS,25-10-2022,No
+CUST-01188,Harry Wilson,Bronze,35-44,Brighton,Instagram / TikTok Ads,04-08-2026,No
+CUST-01189,Mia Hughes,Silver,18-24,Manchester,Instagram / TikTok Ads,21-06-2022,Yes
+CUST-01190,Jack Green,Bronze,25-34,London,Email / Referral,23-06-2024,Yes
+CUST-01191,Lucas Cooper,Silver,35-44,Edinburgh,Organic Search,23-02-2024,Yes
+CUST-01192,Amara Cooper,Gold VIP,18-24,Edinburgh,Paid Search,20-08-2025,No
+CUST-01193,Oliver Cooper,Guest / Non-Member,55+,Cambridge,Organic Search,05-03-2025,No
+CUST-01194,Kwame Clarke,Silver,35-44,London,Instagram / TikTok Ads,22-10-2025,No
+CUST-01195,Oliver Taylor,Guest / Non-Member,25-34,Cambridge,Instagram / TikTok Ads,14-01-2024,No
+CUST-01196,Tariq Lewis,Silver,35-44,Manchester,Instagram / TikTok Ads,24-07-2026,Yes
+CUST-01197,Sophia Taylor,Guest / Non-Member,18-24,Liverpool,Instagram / TikTok Ads,04-11-2025,Yes
+CUST-01198,Amelia Martin,Bronze,35-44,Birmingham,In-Store POS,21-12-2022,Yes
+CUST-01199,Daniel Johnson,Gold VIP,25-34,Leeds,Organic Search,05-09-2026,Yes
+CUST-01200,Leo Harris,Guest / Non-Member,25-34,Manchester,Instagram / TikTok Ads,19-01-2026,No
