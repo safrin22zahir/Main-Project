@@ -1,0 +1,11 @@
+store_id,store_name,channel_type,store_tier,city,region,sq_ft,opened_date
+STR-001,London Oxford Street Flagship,Brick & Mortar,Flagship,London,Greater London,14500,2018-04-12
+STR-002,London Westfield Stratford,Brick & Mortar,Tier 1 Mall,London,Greater London,8200,2019-09-01
+STR-003,Manchester Arndale,Brick & Mortar,Tier 1 Mall,Manchester,North West,7600,2019-11-15
+STR-004,Birmingham Bullring,Brick & Mortar,Tier 1 Mall,Birmingham,West Midlands,7400,2020-07-20
+STR-005,Edinburgh Princes Street,Brick & Mortar,High Street,Edinburgh,Scotland,6100,2021-03-10
+STR-006,Leeds Trinity,Brick & Mortar,Tier 2 Mall,Leeds,Yorkshire,5400,2021-10-05
+STR-007,Bristol Cabot Circus,Brick & Mortar,Tier 2 Mall,Bristol,South West,5200,2022-05-18
+STR-008,Bicester Village Outlet,Outlet,Outlet,Bicester,South East,6800,2022-08-22
+STR-009,UK Web Storefront,E-Commerce,Digital,Online,National,0,2017-01-01
+STR-010,iOS & Android Mobile App,Mobile App,Digital,Online,National,0,2020-02-14
